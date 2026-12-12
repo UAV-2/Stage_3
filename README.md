@@ -157,6 +157,21 @@ Inside each run folder:
 `A-n4-exp-r1-antiguo` is a failed first attempt of A-n4-exp-r1 (an HTTP timeout while creating tasks over Wi-Fi), kept
 for transparency; it is not used in the results.
 
+### Which runs are behind each table and figure of the report
+
+`python scripts/aggregate_results.py` rebuilds every table in `results/summary/` and every figure in `report/figures/`
+from the run folders. Numbers refer to [report/report.pdf](report/report.pdf).
+
+| Report item | Runs | Files |
+|---|---|---|
+| Section 5.1, integrity | all 24 `*-exp-*` and 9 `*-crash*` runs | `verify_<run>.json`; expected answers in `results/expected_*.json` |
+| Table 6, Figure 3 (`scaling_throughput.png`), Figure 4 (`concurrency.png`) | `A-n{2,3,4,5}-exp-r{1,2,3}`, `B-n{2,3,4,5}-exp-r{1,2,3}` | `search_summary.csv` → `summary/benchmarks_by_config.csv`, `benchmarks_by_concurrency.csv`, `benchmarks_per_run.csv` |
+| Table 7, Figure 5 (`scaling_ingest.png`), ingestion and freshness | same 24 runs | `pipeline.csv`, `freshness.csv`, `tasks_<run>.csv` → `summary/benchmarks_per_run.csv` |
+| Table 8, Figure 6 (`resources_cpu_n4.png`), resources | `A-n4-exp-r{1,2,3}`, `B-n4-exp-r{1,2,3}` | `results/resources/<node>.csv`, `run_windows.csv` → `summary/resources_by_config.csv` |
+| Table 9, node × task matrix | `A-n5-exp-r1`, `B-n5-exp-r1` | `pipeline.csv`, `search_summary.csv`, `tasks_<run>.csv` |
+| Table 10, Figure 7 (`chaos_timeline.png`, r1 runs), chaos | `A-n4-crash1-r{1,2,3}`, `A-n4-crash2-r{1,2,3}`, `B-n4-crash1-r{1,2,3}` | `faults.csv`, `routing.json`, `search_summary.csv`, `search_timeline.csv`, `search_requests.csv` → `summary/chaos_per_run.csv` |
+| Table 11, video timestamps | `A-n4-crash1-r1` (video 1:41–3:20), `B-n4-crash1-r1` (3:31–5:05), `A-n4-crash2-r1` (phone footage, 0:50–1:30) | `results/<run>.console.log` |
+
 ## API
 
 | Who uses it | Routes |
