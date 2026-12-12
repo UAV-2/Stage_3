@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>es.ulpgc.bigdata</groupId>
+    <artifactId>search-engine-stage3</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>worker</artifactId>
+  <name>Worker: un mismo proceso que puede ingerir, indexar y buscar (miembro de Hazelcast)</name>
+
+  <properties>
+    <main.class>es.ulpgc.bigdata.searchengine.worker.WorkerApp</main.class>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>es.ulpgc.bigdata</groupId>
+      <artifactId>common</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.hazelcast</groupId>
+      <artifactId>hazelcast</artifactId>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <finalName>worker</finalName>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-shade-plugin</artifactId>
+      </plugin>
+    </plugins>
+  </build>
+</project>
