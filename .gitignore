@@ -1,0 +1,12 @@
+target/
+data/
+logs/
+run/
+cache/
+deploy/cluster.env
+*.tmp
+.idea/
+*.iml
+.DS_Store
+__pycache__/
+results/local-*/
