@@ -1,0 +1,737 @@
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 (diseño A) en http://192.168.1.47:8081: uniéndose al clúster stage3-a con [192.168.1.47]
+Dec 11, 2026 1:39:27 PM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.1.47, 192.168.1.47]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Using public address: [192.168.1.47]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.1.47]:5701
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Cluster name: stage3-a
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.1.47]:5701 [stage3-a] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.1.47]:5701 [stage3-a] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.1.47]:5701 [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTING
+[hz.hugoamador-8081.cached.thread-2] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5702 is added to the blacklist.
+[hz.hugoamador-8081.cached.thread-3] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5703 is added to the blacklist.
+[main] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:1, ver:1} [
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d this
+]
+
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTED
+[main] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initializing cluster partition table arrangement...
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@60dd0587{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@38c9e0d6{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@33f2df51{STARTING}[11.0.24,sto=0] @3884ms
+[main] INFO io.javalin.Javalin - Javalin started in 62ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-8081: [ingest, index, search]
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 listo; roles [ingest, index, search]
+[hz.hugoamador-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.1.47:5701 and /192.168.1.47:50400
+[hz.hugoamador-8081.generic-operation.thread-2] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:2, ver:2} [
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d this
+	Member [192.168.1.47]:5702 - 0007e2eb-a08e-41bf-9630-0869d0243604
+]
+
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Repartitioning cluster data. Migration tasks count: 271
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] All migration tasks have been completed. (repartitionTime=Fri Dec 11 13:39:35 WET 2026, plannedMigrations=271, completedMigrations=271, remainingMigrations=0, totalCompletedMigrations=271)
+[hz.hugoamador-8081.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.1.47]:5701 [stage3-a] [5.5.0] Received auth from Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50406, qualifier=null, endpoint=[192.168.1.47]:50406, remoteUuid=d62b7766-6fe9-4ac2-9d17-2639988aae69, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: d62b7766-6fe9-4ac2-9d17-2639988aae69, client name: gw-hugoamador, client version: 5.5.0
+[hz.hugoamador-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 11 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 11 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 20 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 21 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 22 libros)
+[hz.hugoamador-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 17 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 17 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 20 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 10 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 30 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 39 libros)
+[hz.hugoamador-8081.IO.thread-in-0] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-a] [5.5.0] Connection[id=1, /192.168.1.47:5701->/192.168.1.47:50400, qualifier=null, endpoint=[192.168.1.47]:5702, remoteUuid=0007e2eb-a08e-41bf-9630-0869d0243604, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Exception in Connection[id=1, /192.168.1.47:5701->/192.168.1.47:50400, qualifier=null, endpoint=[192.168.1.47]:5702, remoteUuid=0007e2eb-a08e-41bf-9630-0869d0243604, alive=true, connectionType=MEMBER, planeIndex=0], thread=hz.hugoamador-8081.IO.thread-in-0
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-8081.cached.thread-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.1.47]:5701 [stage3-a] [5.5.0] Connecting to /192.168.1.47:5702, timeout: 10000, bind-any: true
+[hz.hugoamador-8081.cached.thread-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.1.47]:5701 [stage3-a] [5.5.0] Could not connect to: /192.168.1.47:5702. Reason: IOException[Connection refused: getsockopt to address /192.168.1.47:5702]
+[hz.hugoamador-8081.cached.thread-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.1.47]:5701 [stage3-a] [5.5.0] Connecting to /192.168.1.47:5702, timeout: 10000, bind-any: true
+[hz.hugoamador-8081.cached.thread-5] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.1.47]:5701 [stage3-a] [5.5.0] This node does not have a connection to Member [192.168.1.47]:5702 - 0007e2eb-a08e-41bf-9630-0869d0243604
+[hz.hugoamador-8081.cached.thread-5] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.1.47]:5701 [stage3-a] [5.5.0] Suspecting Member [192.168.1.47]:5702 - 0007e2eb-a08e-41bf-9630-0869d0243604 because it has not sent any heartbeats since 2026-12-11 13:40:49.922. Now: 2026-12-11 13:41:00.320, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-8081.cached.thread-5] INFO com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.1.47]:5701 [stage3-a] [5.5.0] Removing Member [192.168.1.47]:5702 - 0007e2eb-a08e-41bf-9630-0869d0243604
+[hz.hugoamador-8081.cached.thread-5] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Storing snapshot of partition assignments while removing UUID 0007e2eb-a08e-41bf-9630-0869d0243604
+[hz.hugoamador-8081.cached.thread-5] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:1, ver:3} [
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d this
+]
+
+[hz.hugoamador-8081.cached.thread-3] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.1.47]:5701 [stage3-a] [5.5.0] Committing/rolling-back live transactions of [192.168.1.47]:5702, UUID: 0007e2eb-a08e-41bf-9630-0869d0243604
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Partition balance is ok, no need to repartition.
+[hz.hugoamador-8081.cached.thread-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.1.47]:5701 [stage3-a] [5.5.0] Could not connect to: /192.168.1.47:5702. Reason: IOException[Connection refused: getsockopt to address /192.168.1.47:5702]
+[hz.hugoamador-8081.IO.thread-in-3] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.1.47:5701 and /192.168.1.47:50582
+[hz.hugoamador-8081.generic-operation.thread-1] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:2, ver:4} [
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d this
+	Member [192.168.1.47]:5702 - 55492dbc-5dc9-45e9-8fff-7e0a277b24ae
+]
+
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Repartitioning cluster data. Migration tasks count: 271
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] All migration tasks have been completed. (repartitionTime=Fri Dec 11 13:41:09 WET 2026, plannedMigrations=271, completedMigrations=271, remainingMigrations=0, totalCompletedMigrations=542)
+[hz.hugoamador-8081.IO.thread-in-1] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-a] [5.5.0] Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50406, qualifier=null, endpoint=[192.168.1.47]:50406, remoteUuid=d62b7766-6fe9-4ac2-9d17-2639988aae69, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Exception in Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50406, qualifier=null, endpoint=[192.168.1.47]:50406, remoteUuid=d62b7766-6fe9-4ac2-9d17-2639988aae69, alive=true, connectionType=JVM, planeIndex=-1], thread=hz.hugoamador-8081.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-8081.event-3] INFO com.hazelcast.client.impl.ClientEndpointManager - [192.168.1.47]:5701 [stage3-a] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50406, qualifier=null, endpoint=[192.168.1.47]:50406, remoteUuid=d62b7766-6fe9-4ac2-9d17-2639988aae69, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=d62b7766-6fe9-4ac2-9d17-2639988aae69, clientName=gw-hugoamador, authenticated=true, clientVersion=5.5.0, creationTime=1796996378446, latest clientAttributes=lastStatisticsCollectionTime=1796996468508,enterprise=false,clientType=JVM,clientVersion=5.5.0,clusterConnectionTimestamp=1796996378432,clientAddress=192.168.1.47,clientName=gw-hugoamador,credentials.principal=null,os.committedVirtualMemorySize=0,os.freePhysicalMemorySize=16123748352,os.freeSwapSpaceSize=0,os.maxFileDescriptorCount=0,os.openFileDescriptorCount=0,os.processCpuTime=0,os.systemLoadAverage=-1.0,os.totalPhysicalMemorySize=34028589056,os.totalSwapSpaceSize=0,runtime.availableProcessors=28,runtime.freeMemory=257999584,runtime.maxMemory=536870912,runtime.totalMemory=286261248,runtime.uptime=90492,runtime.usedMemory=28262832, labels=[]}
+===== Fri Dec 11 13:42:33 GMTST 2026 start-worker hugoamador-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 (diseño A) en http://192.168.1.47:8081: uniéndose al clúster stage3-a con [192.168.1.47]
+Dec 11, 2026 1:42:33 PM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.1.47, 192.168.1.47]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Using public address: [192.168.1.47]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.1.47]:5701
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Cluster name: stage3-a
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.1.47]:5701 [stage3-a] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.1.47]:5701 [stage3-a] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.1.47]:5701 [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTING
+[hz.hugoamador-8081.cached.thread-2] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5702 is added to the blacklist.
+[hz.hugoamador-8081.cached.thread-3] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5703 is added to the blacklist.
+[main] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:1, ver:1} [
+	Member [192.168.1.47]:5701 - 61310e0e-75c4-46fc-825b-502f5d5d300d this
+]
+
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTED
+[main] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initializing cluster partition table arrangement...
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@60dd0587{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@38c9e0d6{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@33f2df51{STARTING}[11.0.24,sto=0] @3892ms
+[main] INFO io.javalin.Javalin - Javalin started in 68ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-8081: [ingest, index, search]
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 listo; roles [ingest, index, search]
+[search-audit] INFO es.ulpgc.bigdata.searchengine.worker.store.DocumentStore - Recuperados 19 libros desde C:\Users\hugoa\Downloads\entrega_stage3\stage_3\data\a-8081\documents
+===== Fri Dec 11 13:42:53 GMTST 2026 start-worker hugoamador-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 (diseño A) en http://192.168.1.47:8081: uniéndose al clúster stage3-a con [192.168.1.47]
+Dec 11, 2026 1:42:53 PM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.1.47, 192.168.1.47]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Using public address: [192.168.1.47]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.1.47]:5701
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Cluster name: stage3-a
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.1.47]:5701 [stage3-a] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.1.47]:5701 [stage3-a] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.1.47]:5701 [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTING
+[hz.hugoamador-8081.cached.thread-3] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5703 is added to the blacklist.
+[hz.hugoamador-8081.cached.thread-2] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5702 is added to the blacklist.
+[main] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:1, ver:1} [
+	Member [192.168.1.47]:5701 - c9e3bdf9-b32e-4239-a3ee-92fc79878a43 this
+]
+
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTED
+[main] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initializing cluster partition table arrangement...
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@60dd0587{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@38c9e0d6{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@33f2df51{STARTING}[11.0.24,sto=0] @3868ms
+[main] INFO io.javalin.Javalin - Javalin started in 62ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-8081: [ingest, index, search]
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 listo; roles [ingest, index, search]
+[search-audit] INFO es.ulpgc.bigdata.searchengine.worker.store.DocumentStore - Recuperados 19 libros desde C:\Users\hugoa\Downloads\entrega_stage3\stage_3\data\a-8081\documents
+===== Fri Dec 11 13:46:18 GMTST 2026 start-worker hugoamador-47-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-47-8081 (diseño A) en http://192.168.1.47:8081: uniéndose al clúster stage3-a con [192.168.1.47, 192.168.1.47, 192.168.1.47]
+Dec 11, 2026 1:46:19 PM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.1.47, 192.168.1.47]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Using public address: [192.168.1.47]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.1.47]:5701
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Cluster name: stage3-a
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-a] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.1.47]:5701 [stage3-a] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.1.47]:5701 [stage3-a] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.1.47]:5701 [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTING
+[hz.hugoamador-47-8081.cached.thread-1] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5703 is added to the blacklist.
+[hz.hugoamador-47-8081.cached.thread-2] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5702 is added to the blacklist.
+[main] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:1, ver:1} [
+	Member [192.168.1.47]:5701 - d8ea9ce0-5a43-4d77-bb07-93a0c7c50218 this
+]
+
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-a] [5.5.0] [192.168.1.47]:5701 is STARTED
+[main] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initializing cluster partition table arrangement...
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@60dd0587{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@38c9e0d6{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@33f2df51{STARTING}[11.0.24,sto=0] @3885ms
+[main] INFO io.javalin.Javalin - Javalin started in 64ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-47-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-47-8081: [ingest, index, search]
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-47-8081 listo; roles [ingest, index, search]
+[search-audit] INFO es.ulpgc.bigdata.searchengine.worker.store.DocumentStore - Recuperados 19 libros desde C:\Users\hugoa\Downloads\entrega_stage3\stage_3\data\a-8081\documents
+[hz.hugoamador-47-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.1.47:5701 and /192.168.1.47:50846
+[hz.hugoamador-47-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-a] [5.5.0] 
+
+Members {size:2, ver:2} [
+	Member [192.168.1.47]:5701 - d8ea9ce0-5a43-4d77-bb07-93a0c7c50218 this
+	Member [192.168.1.47]:5702 - bc05a9ab-da8b-47e8-ba7a-2a509acfc02d
+]
+
+[hz.hugoamador-47-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] Repartitioning cluster data. Migration tasks count: 271
+[hz.hugoamador-47-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-a] [5.5.0] All migration tasks have been completed. (repartitionTime=Fri Dec 11 13:46:26 WET 2026, plannedMigrations=271, completedMigrations=271, remainingMigrations=0, totalCompletedMigrations=271)
+[hz.hugoamador-47-8081.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.1.47]:5701 [stage3-a] [5.5.0] Received auth from Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50853, qualifier=null, endpoint=[192.168.1.47]:50853, remoteUuid=48dbb18e-1883-4991-9803-b69b4f6f6d08, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 48dbb18e-1883-4991-9803-b69b4f6f6d08, client name: gw-hugoamador, client version: 5.5.0
+[hz.hugoamador-47-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-47-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 5 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 8 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 2 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 10 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 4: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 11 libros)
+[hz.hugoamador-47-8081.IO.thread-in-1] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-a] [5.5.0] Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50853, qualifier=null, endpoint=[192.168.1.47]:50853, remoteUuid=48dbb18e-1883-4991-9803-b69b4f6f6d08, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Exception in Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50853, qualifier=null, endpoint=[192.168.1.47]:50853, remoteUuid=48dbb18e-1883-4991-9803-b69b4f6f6d08, alive=true, connectionType=JVM, planeIndex=-1], thread=hz.hugoamador-47-8081.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-47-8081.event-5] INFO com.hazelcast.client.impl.ClientEndpointManager - [192.168.1.47]:5701 [stage3-a] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50853, qualifier=null, endpoint=[192.168.1.47]:50853, remoteUuid=48dbb18e-1883-4991-9803-b69b4f6f6d08, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=48dbb18e-1883-4991-9803-b69b4f6f6d08, clientName=gw-hugoamador, authenticated=true, clientVersion=5.5.0, creationTime=1796996789897, latest clientAttributes=lastStatisticsCollectionTime=1796996789948,enterprise=false,clientType=JVM,clientVersion=5.5.0,clusterConnectionTimestamp=1796996789886,clientAddress=192.168.1.47,clientName=gw-hugoamador,credentials.principal=null,os.committedVirtualMemorySize=0,os.freePhysicalMemorySize=17478828032,os.freeSwapSpaceSize=0,os.maxFileDescriptorCount=0,os.openFileDescriptorCount=0,os.processCpuTime=0,os.systemLoadAverage=-1.0,os.totalPhysicalMemorySize=34028589056,os.totalSwapSpaceSize=0,runtime.availableProcessors=28,runtime.freeMemory=18952544,runtime.maxMemory=536870912,runtime.totalMemory=38797312,runtime.uptime=907,runtime.usedMemory=19844768, labels=[]}
+===== Sat Dec 12 10:13:42 GMTST 2026 start-worker hugoamador-1-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-1-8081 (diseño A) en http://192.168.137.1:8081: uniéndose al clúster stage3-a con [192.168.137.1, 192.168.137.40, 192.168.137.133, 192.168.137.59, 192.168.137.47]
+Dec 12, 2026 10:13:42 AM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.137.1, 192.168.137.1]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-a] [5.5.0] Using public address: [192.168.137.1]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.137.1]:5701 [stage3-a] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-a] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-a] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.137.1]:5701
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-a] [5.5.0] Cluster name: stage3-a
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-a] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-a] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.137.1]:5701 [stage3-a] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.137.1]:5701 [stage3-a] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.137.1]:5701 [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.137.1]:5701 [stage3-a] [5.5.0] [192.168.137.1]:5701 is STARTING
+[hz.hugoamador-1-8081.IO.thread-in-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.137.1:55270 and /192.168.137.59:5701
+[hz.hugoamador-1-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.137.1:55259 and /192.168.137.40:5701
+[hz.hugoamador-1-8081.IO.thread-in-3] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.137.1:55261 and /192.168.137.133:5701
+[hz.hugoamador-1-8081.IO.thread-in-3] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-a] [5.5.0] Initialized new cluster connection between /192.168.137.1:55260 and /192.168.137.47:5701
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-a] [5.5.0] 
+
+Members {size:5, ver:23} [
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb this
+]
+
+[hz.hugoamador-1-8081.generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-2] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-6] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-3] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-10] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-9] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.137.1]:5701 [stage3-a] [5.5.0] [192.168.137.1]:5701 is STARTED
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@4ed4a7e4{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@77681ce4{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@77c233af{STARTING}[11.0.24,sto=0] @1153ms
+[main] INFO io.javalin.Javalin - Javalin started in 76ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 724 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-1-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-1-8081: [ingest, index, search]
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.137.1]:5701 [stage3-a] [5.5.0] Received auth from Connection[id=5, /192.168.137.1:5701->/192.168.137.1:55272, qualifier=null, endpoint=[192.168.137.1]:55272, remoteUuid=36c3598c-c365-4aa3-9008-0cffa16d8567, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 36c3598c-c365-4aa3-9008-0cffa16d8567, client name: gw-hugoamador, client version: 5.5.0
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-1-8081 listo; roles [ingest, index, search]
+[search-audit] INFO es.ulpgc.bigdata.searchengine.worker.store.DocumentStore - Recuperados 1 libros desde C:\Users\hugoa\Downloads\entrega_stage3\stage_3\data\a-8081\documents
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 31 (31 segmentos, 98 libros)
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 2 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 6 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 8 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 11 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 6 (6 segmentos, 15 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 8 (8 segmentos, 22 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 7: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 9 (9 segmentos, 25 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 10 (10 segmentos, 26 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 11 (11 segmentos, 29 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 11: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 12 (12 segmentos, 36 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 13 (13 segmentos, 38 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 14 (14 segmentos, 43 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 15 (15 segmentos, 45 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 16 (16 segmentos, 48 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 17 (17 segmentos, 55 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 18 (18 segmentos, 63 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 18: 8 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 19 (19 segmentos, 70 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 20 (20 segmentos, 71 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 21 (21 segmentos, 76 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 22 (22 segmentos, 79 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 23 (23 segmentos, 80 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 24 (24 segmentos, 83 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 25 (25 segmentos, 85 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 24: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 26 (26 segmentos, 89 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 27 (27 segmentos, 92 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 28 (28 segmentos, 95 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 28: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 29 (29 segmentos, 96 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 30 (30 segmentos, 98 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 31 (31 segmentos, 99 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 32 (32 segmentos, 100 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 33 (33 segmentos, 101 libros)
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 7 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 11 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 5 (5 segmentos, 12 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 5: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 6 (6 segmentos, 13 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 7 (7 segmentos, 22 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 8 (8 segmentos, 26 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 9 (9 segmentos, 30 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 9: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 10 (10 segmentos, 32 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 11 (11 segmentos, 33 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 12: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 12 (12 segmentos, 36 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 13 (13 segmentos, 41 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 14 (14 segmentos, 45 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 15 (15 segmentos, 51 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 16 (16 segmentos, 53 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 15: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 17 (17 segmentos, 54 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 18 (18 segmentos, 58 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 18: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 19 (19 segmentos, 61 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 20 (20 segmentos, 64 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 22 (22 segmentos, 71 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 23: 2 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 25 (25 segmentos, 78 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 26 (26 segmentos, 79 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 27 (27 segmentos, 86 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 28 (28 segmentos, 89 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 29 (29 segmentos, 97 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 30 (30 segmentos, 98 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 31 (31 segmentos, 99 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 32 (32 segmentos, 100 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 33 (33 segmentos, 101 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 33: 1 libros nuevos, 0 ya estaban
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 2 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 7 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 15 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 8 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 19 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 5 (5 segmentos, 27 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 6 (6 segmentos, 30 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 5: 8 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 7 (7 segmentos, 32 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 8 (8 segmentos, 33 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 9 (9 segmentos, 37 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 10 (10 segmentos, 39 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 9: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 11 (11 segmentos, 42 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 12 (12 segmentos, 47 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 13 (13 segmentos, 51 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 13: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 14 (14 segmentos, 52 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 15 (15 segmentos, 55 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 16 (16 segmentos, 58 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 17 (17 segmentos, 63 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 18 (18 segmentos, 67 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 18: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 19 (19 segmentos, 69 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 20 (20 segmentos, 71 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 21 (21 segmentos, 76 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 22 (22 segmentos, 80 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 22: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 23 (23 segmentos, 83 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 24 (24 segmentos, 85 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 25 (25 segmentos, 87 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 26 (26 segmentos, 88 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 26: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 27 (27 segmentos, 90 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 28 (28 segmentos, 92 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 29 (29 segmentos, 96 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 30 (30 segmentos, 97 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 31 (31 segmentos, 98 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 31: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 32 (32 segmentos, 99 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 33 (33 segmentos, 100 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 34 (34 segmentos, 101 libros)
+[hz.hugoamador-1-8081.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-a] [5.5.0] Connection[id=4, /192.168.137.1:55260->/192.168.137.47:5701, qualifier=null, endpoint=[192.168.137.47]:5701, remoteUuid=b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Connection closed by the other side
+[hz.hugoamador-1-8081.cached.thread-15] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-a] [5.5.0] Connecting to /192.168.137.47:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.generic-operation.thread-7] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.137.1]:5701 [stage3-a] [5.5.0] Storing snapshot of partition assignments while removing UUID b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5
+[hz.hugoamador-1-8081.generic-operation.thread-7] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-a] [5.5.0] 
+
+Members {size:4, ver:24} [
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb this
+]
+
+[hz.hugoamador-1-8081.cached.thread-24] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.137.1]:5701 [stage3-a] [5.5.0] Committing/rolling-back live transactions of [192.168.137.47]:5701, UUID: b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5
+[hz.hugoamador-1-8081.cached.thread-15] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-a] [5.5.0] Could not connect to: /192.168.137.47:5701. Reason: IOException[Connection refused: getsockopt to address /192.168.137.47:5701]
+[hz.hugoamador-1-8081.IO.thread-in-1] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-a] [5.5.0] Connection[id=3, /192.168.137.1:55270->/192.168.137.59:5701, qualifier=null, endpoint=[192.168.137.59]:5701, remoteUuid=5dd8e283-e5ed-4897-b69b-93eb1697c252, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Exception in Connection[id=3, /192.168.137.1:55270->/192.168.137.59:5701, qualifier=null, endpoint=[192.168.137.59]:5701, remoteUuid=5dd8e283-e5ed-4897-b69b-93eb1697c252, alive=true, connectionType=MEMBER, planeIndex=0], thread=hz.hugoamador-1-8081.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-1-8081.cached.thread-24] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-a] [5.5.0] Connecting to /192.168.137.59:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.cached.thread-24] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-a] [5.5.0] Could not connect to: /192.168.137.59:5701. Reason: IOException[Connect timed out to address /192.168.137.59:5701]
+[hz.hugoamador-1-8081.cached.thread-6] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] This node does not have a connection to Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+[hz.hugoamador-1-8081.cached.thread-6] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] Suspecting Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 because it has not sent any heartbeats since 2026-12-12 10:19:20.033. Now: 2026-12-12 10:19:30.724, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.cached.thread-6] WARN com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-a] [5.5.0] Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 is suspected to be dead for reason: Suspecting Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 because it has not sent any heartbeats since 2026-12-12 10:19:20.033. Now: 2026-12-12 10:19:30.724, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.137.1]:5701 [stage3-a] [5.5.0] Storing snapshot of partition assignments while removing UUID 5dd8e283-e5ed-4897-b69b-93eb1697c252
+[hz.hugoamador-1-8081.cached.thread-6] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.137.1]:5701 [stage3-a] [5.5.0] Committing/rolling-back live transactions of [192.168.137.59]:5701, UUID: 5dd8e283-e5ed-4897-b69b-93eb1697c252
+[hz.hugoamador-1-8081.async.thread-7] INFO com.hazelcast.internal.partition.operation.MigrationRequestOperation - [192.168.137.1]:5701 [stage3-a] [5.5.0] Failure while executing MigrationInfo{uuid=86a4645a-6bff-4980-8ae1-bd74f7329d8c, partitionId=77, source=null, sourceCurrentReplicaIndex=-1, sourceNewReplicaIndex=-1, destination=[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252, destinationCurrentReplicaIndex=4, destinationNewReplicaIndex=1, master=[192.168.137.40]:5701, initialPartitionVersion=50, partitionVersionIncrement=2, status=ACTIVE}
+com.hazelcast.core.MemberLeftException: Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 has left cluster!
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.onTargetLoss(InvocationMonitor.java:430)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.run0(InvocationMonitor.java:397)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$MonitorTask.run(InvocationMonitor.java:253)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[hz.hugoamador-1-8081.async.thread-19] INFO com.hazelcast.internal.partition.operation.MigrationRequestOperation - [192.168.137.1]:5701 [stage3-a] [5.5.0] Failure while executing MigrationInfo{uuid=e8b3ead3-2b90-4005-bc6a-e534a4bb4454, partitionId=79, source=null, sourceCurrentReplicaIndex=-1, sourceNewReplicaIndex=-1, destination=[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252, destinationCurrentReplicaIndex=4, destinationNewReplicaIndex=1, master=[192.168.137.40]:5701, initialPartitionVersion=50, partitionVersionIncrement=2, status=ACTIVE}
+com.hazelcast.core.MemberLeftException: Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 has left cluster!
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.onTargetLoss(InvocationMonitor.java:430)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.run0(InvocationMonitor.java:397)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$MonitorTask.run(InvocationMonitor.java:253)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[hz.hugoamador-1-8081.async.thread-22] INFO com.hazelcast.internal.partition.operation.MigrationRequestOperation - [192.168.137.1]:5701 [stage3-a] [5.5.0] Failure while executing MigrationInfo{uuid=43e70250-9795-4d41-ba6b-75704f75e1da, partitionId=78, source=null, sourceCurrentReplicaIndex=-1, sourceNewReplicaIndex=-1, destination=[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252, destinationCurrentReplicaIndex=4, destinationNewReplicaIndex=1, master=[192.168.137.40]:5701, initialPartitionVersion=50, partitionVersionIncrement=2, status=ACTIVE}
+com.hazelcast.core.MemberLeftException: Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 has left cluster!
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.onTargetLoss(InvocationMonitor.java:430)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.run0(InvocationMonitor.java:397)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$MonitorTask.run(InvocationMonitor.java:253)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[hz.hugoamador-1-8081.async.thread-17] INFO com.hazelcast.internal.partition.operation.MigrationRequestOperation - [192.168.137.1]:5701 [stage3-a] [5.5.0] Failure while executing MigrationInfo{uuid=38816a8a-ec3d-4dbf-afee-3a895c78c280, partitionId=80, source=null, sourceCurrentReplicaIndex=-1, sourceNewReplicaIndex=-1, destination=[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252, destinationCurrentReplicaIndex=4, destinationNewReplicaIndex=1, master=[192.168.137.40]:5701, initialPartitionVersion=50, partitionVersionIncrement=2, status=ACTIVE}
+com.hazelcast.core.MemberLeftException: Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 has left cluster!
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.onTargetLoss(InvocationMonitor.java:430)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$OnMemberLeftTask.run0(InvocationMonitor.java:397)
+	at com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor$MonitorTask.run(InvocationMonitor.java:253)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-a] [5.5.0] 
+
+Members {size:3, ver:25} [
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb this
+]
+
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] WARN com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-a] [5.5.0] Following unknown addresses are found in partition table sent from master[[192.168.137.40]:5701]. (Probably they have recently joined or left the cluster.) {
+	[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+}
+[hz.hugoamador-1-8081.generic-operation.thread-8] WARN com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-a] [5.5.0] Following unknown addresses are found in partition table sent from master[[192.168.137.40]:5701]. (Probably they have recently joined or left the cluster.) {
+	[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+}
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] WARN com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-a] [5.5.0] Following unknown addresses are found in partition table sent from master[[192.168.137.40]:5701]. (Probably they have recently joined or left the cluster.) {
+	[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+}
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] WARN com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-a] [5.5.0] Following unknown addresses are found in partition table sent from master[[192.168.137.40]:5701]. (Probably they have recently joined or left the cluster.) {
+	[192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+}
+[search-audit] INFO es.ulpgc.bigdata.searchengine.worker.store.DocumentStore - Recuperados 5 libros desde C:\Users\hugoa\Downloads\entrega_stage3\stage_3\data\a-8081\documents
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 4 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 7 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 10 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 11 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 5 (5 segmentos, 17 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 6 (6 segmentos, 22 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 7 (7 segmentos, 26 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 6: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 8: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 8 (8 segmentos, 30 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 9 (9 segmentos, 34 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 10 (10 segmentos, 38 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 11 (11 segmentos, 43 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 12 (12 segmentos, 44 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 13 (13 segmentos, 46 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 11: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 14 (14 segmentos, 51 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 15 (15 segmentos, 55 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 16 (16 segmentos, 57 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 17: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 17 (17 segmentos, 62 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 18 (18 segmentos, 67 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 19 (19 segmentos, 69 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 19: 2 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 20 (20 segmentos, 74 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 21 (21 segmentos, 75 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 22 (22 segmentos, 78 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 22: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 23 (23 segmentos, 80 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 24 (24 segmentos, 86 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 25 (25 segmentos, 90 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 25: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 26 (26 segmentos, 92 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 28: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 28 (28 segmentos, 96 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 29 (29 segmentos, 97 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 30 (30 segmentos, 98 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 30: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 31 (31 segmentos, 99 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 32 (32 segmentos, 100 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 33 (33 segmentos, 101 libros)
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 6 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 8 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 10 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 2 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 16 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 5 (5 segmentos, 18 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 5: 2 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 6 (6 segmentos, 20 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 7 (7 segmentos, 21 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 8 (8 segmentos, 29 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 8: 8 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 9 (9 segmentos, 32 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 9: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 10 (10 segmentos, 37 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 11 (11 segmentos, 38 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 12 (12 segmentos, 44 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 12: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 13 (13 segmentos, 45 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 14 (14 segmentos, 50 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 15 (15 segmentos, 59 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 15: 9 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 16 (16 segmentos, 61 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 17 (17 segmentos, 64 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 17: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 18 (18 segmentos, 68 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 19 (19 segmentos, 71 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 19: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 20 (20 segmentos, 76 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 21 (21 segmentos, 82 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 22 (22 segmentos, 85 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 23 (23 segmentos, 91 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 23: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 24 (24 segmentos, 94 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 25 (25 segmentos, 98 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 25: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 26 (26 segmentos, 99 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 27 (27 segmentos, 100 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 28 (28 segmentos, 101 libros)
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 0 (0 segmentos, 0 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 1 (1 segmentos, 7 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 7 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 2 (2 segmentos, 9 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 3 (3 segmentos, 14 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 4 (4 segmentos, 18 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 5 (5 segmentos, 25 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 6 (6 segmentos, 26 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 7 (7 segmentos, 33 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 7: 7 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 9 (9 segmentos, 37 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 10 (10 segmentos, 38 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 9: 2 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 11 (11 segmentos, 39 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 12 (12 segmentos, 48 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 12: 9 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 13 (13 segmentos, 49 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 14 (14 segmentos, 55 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 6 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 15 (15 segmentos, 57 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 16 (16 segmentos, 58 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 16: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 17 (17 segmentos, 63 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 18 (18 segmentos, 67 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 18: 4 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 19 (19 segmentos, 69 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 20 (20 segmentos, 76 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 20: 7 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 21 (21 segmentos, 83 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 7 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 22 (22 segmentos, 88 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 22: 5 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 23 (23 segmentos, 89 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 24 (24 segmentos, 92 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 25 (25 segmentos, 95 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 25: 3 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 26 (26 segmentos, 97 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 27: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 27 (27 segmentos, 98 libros)
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 28: 1 libros nuevos, 0 ya estaban
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 28 (28 segmentos, 99 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 29 (29 segmentos, 100 libros)
+[replica-sync] INFO es.ulpgc.bigdata.searchengine.worker.search.LocalReplica - Réplica local en la versión 30 (30 segmentos, 101 libros)

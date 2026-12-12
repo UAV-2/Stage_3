@@ -1,0 +1,38 @@
+epoch_ms,host,host_ip,action,detail
+1796996312219,hugoamador,192.168.1.47,start-worker,hugoamador-8081 design=A roles=ingest,index,search
+1796996318810,hugoamador,192.168.1.47,start-worker,hugoamador-8082 design=A roles=ingest,index,search
+1796996325465,hugoamador,192.168.1.47,start-gateway,gw-hugoamador design=A
+1796996357331,hugoamador,192.168.1.47,stop,gateway-a-8080 pid=32672
+1796996357566,hugoamador,192.168.1.47,stop,worker-a-8081 pid=22892
+1796996357782,hugoamador,192.168.1.47,stop,worker-a-8082 pid=30088
+1796996367688,hugoamador,192.168.1.47,start-worker,hugoamador-8081 design=A roles=ingest,index,search
+1796996374307,hugoamador,192.168.1.47,start-worker,hugoamador-8082 design=A roles=ingest,index,search
+1796996377986,hugoamador,192.168.1.47,start-gateway,gw-hugoamador design=A
+1796996468144,hugoamador,192.168.1.47,start-worker,hugoamador-8082 design=A roles=ingest,index,search
+1796996496774,hugoamador,192.168.1.47,stop,gateway-a-8080 pid=33500
+1796996496990,hugoamador,192.168.1.47,stop,worker-a-8081 pid=39048
+1796996497192,hugoamador,192.168.1.47,stop,worker-a-8082 pid=33360
+1796996504504,hugoamador,192.168.1.47,start-worker,hugoamador-8081 design=B roles=ingest,index,search
+1796996511115,hugoamador,192.168.1.47,start-worker,hugoamador-8082 design=B roles=ingest,index,search
+1796996514785,hugoamador,192.168.1.47,start-gateway,gw-hugoamador design=B
+1796996539656,hugoamador,192.168.1.47,stop,gateway-b-8080 pid=30116
+1796996539882,hugoamador,192.168.1.47,stop,worker-b-8081 pid=40208
+1796996540109,hugoamador,192.168.1.47,stop,worker-b-8082 pid=36204
+1796996553366,hugoamador,192.168.1.47,start-worker,hugoamador-8081 design=A roles=ingest,index,search
+1796996564058,hugoamador,192.168.1.47,stop,worker-a-8081 pid=30428
+1796996573597,hugoamador,192.168.1.47,start-worker,hugoamador-8081 design=A roles=ingest,index,search
+1796996584284,hugoamador,192.168.1.47,stop,worker-a-8081 pid=30000
+1796996779025,hugoamador,192.168.1.47,start-worker,hugoamador-47-8081 design=A roles=ingest,index,search
+1796996785678,hugoamador,192.168.1.47,start-worker,hugoamador-47-8082 design=A roles=ingest,index,search
+1796996789441,hugoamador,192.168.1.47,start-gateway,gw-hugoamador design=A
+1796996815986,hugoamador,192.168.1.47,stop,gateway-a-8080 pid=36816
+1796996816225,hugoamador,192.168.1.47,stop,worker-a-8081 pid=7052
+1796996816436,hugoamador,192.168.1.47,stop,worker-a-8082 pid=34092
+1797067598242,hugoamador,192.168.137.1,start-gateway,gw-hugoamador design=A
+1797070422134,hugoamador,192.168.137.1,start-worker,hugoamador-1-8081 design=A roles=ingest,index,search
+1797071116427,hugoamador,192.168.137.1,stop,worker-a-8081 pid=24708
+1797071516409,hugoamador,192.168.137.1,stop,gateway-a-8080 pid=35960
+1797071519101,hugoamador,192.168.137.1,start-gateway,gw-hugoamador design=B
+1797071988249,hugoamador,192.168.137.1,start-worker,hugoamador-1-8081 design=B roles=ingest,index,search
+1797072322360,hugoamador,192.168.137.1,stop,worker-b-8081 pid=38676
+1797073257634,hugoamador,192.168.137.1,start-worker,hugoamador-1-8081 design=B roles=ingest,index,search

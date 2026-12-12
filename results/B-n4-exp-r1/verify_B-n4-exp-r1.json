@@ -1,0 +1,37 @@
+{
+  "run_id": "B-n4-exp-r1",
+  "at": 1797072430847,
+  "query_checks": 70,
+  "query_targets": [
+    "http://192.168.137.1:8080/api",
+    "http://192.168.137.133:8081",
+    "http://192.168.137.47:8081",
+    "http://192.168.137.40:8081",
+    "http://192.168.137.59:8081"
+  ],
+  "query_mismatches": [],
+  "documents_in_cluster": 98,
+  "documents_missing": [],
+  "documents_checksum_mismatch": [],
+  "documents_not_expected": [],
+  "index_version": 34,
+  "books_published": 98,
+  "books_not_published": [],
+  "books_published_not_expected": [],
+  "tasks": {
+    "INDEX": {
+      "DONE": 98
+    },
+    "INGEST": {
+      "DONE": 98,
+      "FAILED": 2
+    }
+  },
+  "tasks_failed": [
+    "ingest-40 (NOT_FOUND: el libro no existe en el origen)",
+    "ingest-52 (NOT_FOUND: el libro no existe en el origen)"
+  ],
+  "tasks_retried_or_taken_over": [],
+  "problems": 0,
+  "ok": true
+}

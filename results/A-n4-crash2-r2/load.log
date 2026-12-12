@@ -1,0 +1,3 @@
+[A-n4-crash2-r2] concurrencia 8: 0 s de calentamiento + 120 s de medida
+  c=8  691 consultas/s  media 11.57 ms  p95 30.05 ms  máx 3029.9 ms  errores 0  instancias {Air-de-Amai-2-133-8081=33715, MacBook-Pro-de-Hugo-47-8081=9410, fedora-40-8081=31995, hugoamador-59-8081=7792}
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n4-crash2-r2

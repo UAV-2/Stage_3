@@ -1,0 +1,22 @@
+== A-n2-exp-r3: diseño A, libros 1-100, concurrencias 1,4,16,32
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n2-exp-r3\cluster_before.json
+[A-n2-exp-r3] 100 libros en el diseño A con 2 miembros
+  ingesta: 98 libros (2 fallidos) en 51.7 s = 1.89 libros/s
+  buscables: 98 libros en 54.1 s = 1.81 libros/s; 600653 postings (11160 postings/s)
+  por worker: ingesta {Air-de-Amai-2-133-8081@192.168.137.133=49, fedora-40-8081@192.168.137.40=49}, indexación {Air-de-Amai-2-133-8081@192.168.137.133=33, fedora-40-8081@192.168.137.40=65}, tareas repetidas 0
+Verificación A-n2-exp-r3: 42 comprobaciones de consultas (0 distintas), 98 libros (0 faltan, 0 con sha256 distinto), 98 publicados (0 sin publicar), 0 tareas repetidas -> OK
+[A-n2-exp-r3] concurrencia 1: 3 s de calentamiento + 10 s de medida
+  c=1  339 consultas/s  media 2.95 ms  p95 5.52 ms  máx 48.3 ms  errores 0  instancias {Air-de-Amai-2-133-8081=1693, fedora-40-8081=1694}
+[A-n2-exp-r3] concurrencia 4: 3 s de calentamiento + 10 s de medida
+  c=4  721 consultas/s  media 5.55 ms  p95 10.88 ms  máx 408.9 ms  errores 0  instancias {Air-de-Amai-2-133-8081=3603, fedora-40-8081=3602}
+[A-n2-exp-r3] concurrencia 16: 3 s de calentamiento + 10 s de medida
+  c=16  1700 consultas/s  media 9.41 ms  p95 18.09 ms  máx 43.0 ms  errores 0  instancias {Air-de-Amai-2-133-8081=8502, fedora-40-8081=8502}
+[A-n2-exp-r3] concurrencia 32: 3 s de calentamiento + 10 s de medida
+  c=32  2506 consultas/s  media 12.77 ms  p95 24.30 ms  máx 58.8 ms  errores 0  instancias {Air-de-Amai-2-133-8081=12532, fedora-40-8081=12532}
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n2-exp-r3
+  sonda 1: indexada 2494 ms tras subirla; visible en 2/2 instancias, la última a 6 ms
+  sonda 2: indexada 2204 ms tras subirla; visible en 2/2 instancias, la última a 9 ms
+  sonda 3: indexada 2546 ms tras subirla; visible en 2/2 instancias, la última a 3 ms
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n2-exp-r3\freshness.csv
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n2-exp-r3\cluster_after.json
+== Resultados en results/A-n2-exp-r3

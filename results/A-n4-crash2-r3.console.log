@@ -1,0 +1,21 @@
+== A-n4-crash2-r3: diseño A, 4 instancias listas, fallo a los 30s, restauración a los 75s
+[A-n4-crash2-r3-base] 60 libros en el diseño A con 4 miembros
+  ingesta: 58 libros (2 fallidos) en 17.9 s = 3.24 libros/s
+  buscables: 58 libros en 19.5 s = 2.97 libros/s; 340063 postings (1713 postings/s)
+  por worker: ingesta {Air-de-Amai-2-133-8081@192.168.137.133=15, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=13, fedora-40-8081@192.168.137.40=14, hugoamador-59-8081@192.168.137.59=16}, indexación {Air-de-Amai-2-133-8081@192.168.137.133=10, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=2, fedora-40-8081@192.168.137.40=13, hugoamador-59-8081@192.168.137.59=33}, tareas repetidas 0
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n4-crash2-r3\cluster_before.json
+>> start load=8 clients 120s, ingest 61-100
+>> fault: crash 192.168.137.59,192.168.137.47
+
+========================================
+  CAÍDA: 192.168.137.59,192.168.137.47. NO toques nada hasta que se pida restaurar.
+========================================
+>> restore: echo "N3 y N4 vuelven solos (bucles en N3 y N4)"
+N3 y N4 vuelven solos (bucles en N3 y N4)
+>> load finished
+>> ingestion finished
+  c=8  602 consultas/s  media 13.17 ms  p95 34.76 ms  máx 3016.7 ms  errores 3  instancias {Air-de-Amai-2-133-8081=29016, MacBook-Pro-de-Hugo-47-8081=8331, fedora-40-8081=27529, hugoamador-59-8081=7410}
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n4-crash2-r3
+Verificación A-n4-crash2-r3: 70 comprobaciones de consultas (0 distintas), 98 libros (0 faltan, 0 con sha256 distinto), 98 publicados (0 sin publicar), 0 tareas repetidas -> OK
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\A-n4-crash2-r3\cluster_after.json
+== Resultados en results/A-n4-crash2-r3 (faults.csv, search_timeline.csv, routing.json, tasks_A-n4-crash2-r3-during.csv, verify_A-n4-crash2-r3.json)

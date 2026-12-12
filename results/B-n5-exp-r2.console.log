@@ -1,0 +1,22 @@
+== B-n5-exp-r2: diseño B, libros 1-100, concurrencias 1,4,16,32
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n5-exp-r2\cluster_before.json
+[B-n5-exp-r2] 100 libros en el diseño B con 5 miembros
+  ingesta: 98 libros (2 fallidos) en 33.3 s = 2.94 libros/s
+  buscables: 98 libros en 37.6 s = 2.60 libros/s; 600653 postings (2747 postings/s)
+  por worker: ingesta {Air-de-Amai-2-133-8081@192.168.137.133=20, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=18, fedora-40-8081@192.168.137.40=20, hugoamador-1-8081@192.168.137.1=18, hugoamador-59-8081@192.168.137.59=22}, indexación {Air-de-Amai-2-133-8081@192.168.137.133=14, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=12, fedora-40-8081@192.168.137.40=15, hugoamador-1-8081@192.168.137.1=28, hugoamador-59-8081@192.168.137.59=29}, tareas repetidas 0
+Verificación B-n5-exp-r2: 84 comprobaciones de consultas (0 distintas), 98 libros (0 faltan, 0 con sha256 distinto), 98 publicados (0 sin publicar), 0 tareas repetidas -> OK
+[B-n5-exp-r2] concurrencia 1: 3 s de calentamiento + 10 s de medida
+  c=1  37 consultas/s  media 26.88 ms  p95 54.39 ms  máx 125.2 ms  errores 0  instancias {Air-de-Amai-2-133-8081=74, MacBook-Pro-de-Hugo-47-8081=74, fedora-40-8081=75, hugoamador-1-8081=75, hugoamador-59-8081=75}
+[B-n5-exp-r2] concurrencia 4: 3 s de calentamiento + 10 s de medida
+  c=4  65 consultas/s  media 61.39 ms  p95 129.44 ms  máx 475.9 ms  errores 0  instancias {Air-de-Amai-2-133-8081=131, MacBook-Pro-de-Hugo-47-8081=131, fedora-40-8081=130, hugoamador-1-8081=130, hugoamador-59-8081=131}
+[B-n5-exp-r2] concurrencia 16: 3 s de calentamiento + 10 s de medida
+  c=16  169 consultas/s  media 95.16 ms  p95 174.99 ms  máx 299.7 ms  errores 0  instancias {Air-de-Amai-2-133-8081=338, MacBook-Pro-de-Hugo-47-8081=338, fedora-40-8081=338, hugoamador-1-8081=339, hugoamador-59-8081=338}
+[B-n5-exp-r2] concurrencia 32: 3 s de calentamiento + 10 s de medida
+  c=32  241 consultas/s  media 134.88 ms  p95 280.53 ms  máx 784.4 ms  errores 0  instancias {Air-de-Amai-2-133-8081=481, MacBook-Pro-de-Hugo-47-8081=481, fedora-40-8081=481, hugoamador-1-8081=481, hugoamador-59-8081=481}
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n5-exp-r2
+  sonda 1: indexada 2784 ms tras subirla; visible en 5/5 instancias, la última a 70 ms
+  sonda 2: indexada 2370 ms tras subirla; visible en 5/5 instancias, la última a 37 ms
+  sonda 3: indexada 2584 ms tras subirla; visible en 5/5 instancias, la última a 64 ms
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n5-exp-r2\freshness.csv
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n5-exp-r2\cluster_after.json
+== Resultados en results/B-n5-exp-r2

@@ -1,0 +1,6 @@
+epoch_ms,run_id,event
+1797069164192,A-n4-crash1-r1,start load=8 clients 120s, ingest 61-100
+1797069194261,A-n4-crash1-r1,fault: crash 192.168.137.47
+1797069239399,A-n4-crash1-r1,restore: echo "N4 vuelve a arrancar su worker (automatico, desde N4)"
+1797069285039,A-n4-crash1-r1,load finished
+1797069285077,A-n4-crash1-r1,ingestion finished

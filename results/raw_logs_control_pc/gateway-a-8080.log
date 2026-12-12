@@ -1,0 +1,853 @@
+[main] INFO com.hazelcast.client.impl.spi.ClientInvocationService - gw-hugoamador [stage3-a] [5.5.0] Running with 2 response threads, dynamic=true
+[main] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTING
+[main] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTED
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to cluster: stage3-a
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - gw-hugoamador [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.1.47]:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d
+	Member [192.168.1.47]:5702 - 0007e2eb-a08e-41bf-9630-0869d0243604
+}
+
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.1.47]:5701:5a3da810-c798-407d-b993-61e72283031d, server version: 5.5.0, local address: /192.168.1.47:50406
+[gw-hugoamador.internal-2] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is CLIENT_CONNECTED
+[main] INFO com.hazelcast.client.impl.statistics.ClientStatisticsService - Client statistics is enabled with period 5 seconds.
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@72725ee1{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@87b5b49{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@2eaef76d{STARTING}[11.0.24,sto=0] @706ms
+[main] INFO io.javalin.Javalin - Javalin started in 77ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8080/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - gateway (gw-hugoamador) escuchando en el puerto 8080 con 32 hilos HTTP
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-8082 (NOT_CHECKED) -> grupo de 0 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-8081 (NOT_CHECKED) -> grupo de 0 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8082 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8081 (OK) -> grupo de 2 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.1.47]:5702:0007e2eb-a08e-41bf-9630-0869d0243604, server version: 5.5.0, local address: /192.168.1.47:50410
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d - connected
+	Member [192.168.1.47]:5702 - 0007e2eb-a08e-41bf-9630-0869d0243604 - connected
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-8082 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-8081 (INDEX_NOT_LOADED) -> grupo de 0 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8082 (OK) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8081 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-8081 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-8082 (INDEX_NOT_LOADED) -> grupo de 0 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8081 (OK) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8082 (OK) -> grupo de 2 instancias
+[hz.gw-hugoamador.IO.thread-in-1] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=2, channel=NioChannel{/192.168.1.47:50410->/192.168.1.47:5702}, remoteAddress=[192.168.1.47]:5702, remoteUuid=0007e2eb-a08e-41bf-9630-0869d0243604, clusterUuid=10b22ddc-8bd1-4166-ab9d-9329f57c7cf8, lastReadTime=2026-12-11 13:40:50.562, lastWriteTime=2026-12-11 13:40:50.561, closedTime=2026-12-11 13:40:51.289} closed. Reason: Exception in ClientConnection{alive=true, connectionId=2, channel=NioChannel{/192.168.1.47:50410->/192.168.1.47:5702}, remoteAddress=[192.168.1.47]:5702, remoteUuid=0007e2eb-a08e-41bf-9630-0869d0243604, clusterUuid=10b22ddc-8bd1-4166-ab9d-9329f57c7cf8, lastReadTime=2026-12-11 13:40:50.562, lastWriteTime=2026-12-11 13:40:50.561, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.1.47]:5702:0007e2eb-a08e-41bf-9630-0869d0243604, connection: ClientConnection{alive=false, connectionId=2, channel=NioChannel{/192.168.1.47:50410->/192.168.1.47:5702}, remoteAddress=[192.168.1.47]:5702, remoteUuid=0007e2eb-a08e-41bf-9630-0869d0243604, clusterUuid=10b22ddc-8bd1-4166-ab9d-9329f57c7cf8, lastReadTime=2026-12-11 13:40:50.562, lastWriteTime=2026-12-11 13:40:50.561, closedTime=2026-12-11 13:40:51.289}
+[gateway-http-82] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR hugoamador-8082 (HttpConnectTimeoutException) -> grupo de 1 instancias
+[gw-hugoamador.internal-9] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 0007e2eb-a08e-41bf-9630-0869d0243604, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.1.47:5702
+[gw-hugoamador.internal-6] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 0007e2eb-a08e-41bf-9630-0869d0243604, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.1.47:5702
+[gw-hugoamador.internal-5] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 0007e2eb-a08e-41bf-9630-0869d0243604, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.1.47:5702
+[gw-hugoamador.event-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [1] {
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT hugoamador-8082 (LEFT_REGISTRY) -> grupo de 1 instancias
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d
+	Member [192.168.1.47]:5702 - 55492dbc-5dc9-45e9-8fff-7e0a277b24ae
+}
+
+[gw-hugoamador.internal-5] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.1.47]:5702:55492dbc-5dc9-45e9-8fff-7e0a277b24ae, server version: 5.5.0, local address: /192.168.1.47:50584
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-8082 (NOT_CHECKED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-8082 (OK) -> grupo de 2 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.1.47]:5701 - 5a3da810-c798-407d-b993-61e72283031d - connected
+	Member [192.168.1.47]:5702 - 55492dbc-5dc9-45e9-8fff-7e0a277b24ae - connected
+}
+
+===== Fri Dec 11 13:46:29 GMTST 2026 start-gateway gw-hugoamador =====
+[main] INFO com.hazelcast.client.impl.spi.ClientInvocationService - gw-hugoamador [stage3-a] [5.5.0] Running with 2 response threads, dynamic=true
+[main] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTING
+[main] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTED
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to cluster: stage3-a
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - gw-hugoamador [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.1.47]:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.1.47]:5701 - d8ea9ce0-5a43-4d77-bb07-93a0c7c50218
+	Member [192.168.1.47]:5702 - bc05a9ab-da8b-47e8-ba7a-2a509acfc02d
+}
+
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.1.47]:5701:d8ea9ce0-5a43-4d77-bb07-93a0c7c50218, server version: 5.5.0, local address: /192.168.1.47:50853
+[gw-hugoamador.internal-2] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is CLIENT_CONNECTED
+[main] INFO com.hazelcast.client.impl.statistics.ClientStatisticsService - Client statistics is enabled with period 5 seconds.
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@72725ee1{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@87b5b49{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@2eaef76d{STARTING}[11.0.24,sto=0] @700ms
+[main] INFO io.javalin.Javalin - Javalin started in 77ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8080/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - gateway (gw-hugoamador) escuchando en el puerto 8080 con 32 hilos HTTP
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-47-8082 (NOT_CHECKED) -> grupo de 0 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-47-8081 (NOT_CHECKED) -> grupo de 0 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-47-8081 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-47-8082 (OK) -> grupo de 2 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.1.47]:5702:bc05a9ab-da8b-47e8-ba7a-2a509acfc02d, server version: 5.5.0, local address: /192.168.1.47:50859
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.1.47]:5701 - d8ea9ce0-5a43-4d77-bb07-93a0c7c50218 - connected
+	Member [192.168.1.47]:5702 - bc05a9ab-da8b-47e8-ba7a-2a509acfc02d - connected
+}
+
+===== Sat Dec 12 09:26:38 GMTST 2026 start-gateway gw-hugoamador =====
+[main] INFO com.hazelcast.client.impl.spi.ClientInvocationService - gw-hugoamador [stage3-a] [5.5.0] Running with 2 response threads, dynamic=true
+[main] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTING
+[main] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is STARTED
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to cluster: stage3-a
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - gw-hugoamador [stage3-a] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5701
+[main] INFO com.hazelcast.client.impl.statistics.ClientStatisticsService - Client statistics is enabled with period 5 seconds.
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@2c0b4c83{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@288cdaab{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@771d1ffb{STARTING}[11.0.24,sto=0] @822ms
+[main] INFO io.javalin.Javalin - Javalin started in 75ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8080/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 724 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - gateway (gw-hugoamador) escuchando en el puerto 8080 con 32 hilos HTTP
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Unable to get live cluster connection, retry in 1000 ms, attempt: 1, cluster connect timeout: INFINITE, max backoff: 2000 ms
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Unable to get live cluster connection, retry in 1050 ms, attempt: 2, cluster connect timeout: INFINITE, max backoff: 2000 ms
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Unable to get live cluster connection, retry in 1102 ms, attempt: 3, cluster connect timeout: INFINITE, max backoff: 2000 ms
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5701: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.133]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.133]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.133:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.47]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.47]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.59]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.59]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5702
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5703
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.40]:5703: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.40:5703
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.1]:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Exception during initial connection to [192.168.137.1]:5702: com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5702
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Unable to get live cluster connection, retry in 1157 ms, attempt: 4, cluster connect timeout: INFINITE, max backoff: 2000 ms
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Trying to connect to [192.168.137.40]:5701
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [1] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+}
+
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.40]:5701:2109a756-a76c-44a0-b484-c7fd3165f8ad, server version: 5.5.0, local address: /192.168.137.1:53140
+[gw-hugoamador.internal-3] INFO com.hazelcast.core.LifecycleService - gw-hugoamador [stage3-a] [5.5.0] HazelcastClient 5.5.0 (20240725) is CLIENT_CONNECTED
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED fedora-40-8081 (NOT_CHECKED) -> grupo de 0 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 1 instancias
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [1] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+}
+
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+}
+
+[gw-hugoamador.internal-9] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.133]:5701:d6c536f3-9942-4490-867b-acd9e48ff692, server version: 5.5.0, local address: /192.168.137.1:53148
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED Air-de-Amai-2-133-8081 (NOT_CHECKED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 2 instancias
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+}
+
+[gw-hugoamador.internal-8] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.59]:5701:a5309a95-6e5d-4490-af40-670b7ee6e538, server version: 5.5.0, local address: /192.168.137.1:53159
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-59-8081 (NOT_CHECKED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 3 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+}
+
+[gw-hugoamador.event-5] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+	Member [192.168.137.47]:5701 - 1d1c9ad3-270b-43b2-af2a-7687c70254f0
+}
+
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:1d1c9ad3-270b-43b2-af2a-7687c70254f0, server version: 5.5.0, local address: /192.168.137.1:53175
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+	Member [192.168.137.47]:5701 - 1d1c9ad3-270b-43b2-af2a-7687c70254f0 - connected
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 3 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-59-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY fedora-40-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY Air-de-Amai-2-133-8081 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-59-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY MacBook-Pro-de-Hugo-47-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-59-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY fedora-40-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY MacBook-Pro-de-Hugo-47-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[hz.gw-hugoamador.IO.thread-in-1] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=4, channel=NioChannel{/192.168.137.1:53175->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=1d1c9ad3-270b-43b2-af2a-7687c70254f0, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 09:53:11.348, lastWriteTime=2026-12-12 09:53:14.537, closedTime=2026-12-12 09:53:14.852} closed. Reason: Exception in ClientConnection{alive=true, connectionId=4, channel=NioChannel{/192.168.137.1:53175->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=1d1c9ad3-270b-43b2-af2a-7687c70254f0, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 09:53:11.348, lastWriteTime=2026-12-12 09:53:14.537, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:1d1c9ad3-270b-43b2-af2a-7687c70254f0, connection: ClientConnection{alive=false, connectionId=4, channel=NioChannel{/192.168.137.1:53175->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=1d1c9ad3-270b-43b2-af2a-7687c70254f0, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 09:53:11.348, lastWriteTime=2026-12-12 09:53:14.537, closedTime=2026-12-12 09:53:14.852}
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+}
+
+[gateway-http-184] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR MacBook-Pro-de-Hugo-47-8081 (HttpConnectTimeoutException) -> grupo de 3 instancias
+[gw-hugoamador.internal-6] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 1d1c9ad3-270b-43b2-af2a-7687c70254f0, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 3 instancias
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+	Member [192.168.137.47]:5701 - c22c3cae-9026-44f7-8cab-8b8772d420a1
+}
+
+[gw-hugoamador.internal-10] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:c22c3cae-9026-44f7-8cab-8b8772d420a1, server version: 5.5.0, local address: /192.168.137.1:60775
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT fedora-40-8081 (LEFT_REGISTRY) -> grupo de 3 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED fedora-40-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+	Member [192.168.137.47]:5701 - c22c3cae-9026-44f7-8cab-8b8772d420a1 - connected
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY fedora-40-8081 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY MacBook-Pro-de-Hugo-47-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-59-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=5, channel=NioChannel{/192.168.137.1:60775->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=c22c3cae-9026-44f7-8cab-8b8772d420a1, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:00:23.840, lastWriteTime=2026-12-12 10:00:23.826, closedTime=2026-12-12 10:00:26.081} closed. Reason: Connection closed by the other side
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:c22c3cae-9026-44f7-8cab-8b8772d420a1, connection: ClientConnection{alive=false, connectionId=5, channel=NioChannel{/192.168.137.1:60775->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=c22c3cae-9026-44f7-8cab-8b8772d420a1, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:00:23.840, lastWriteTime=2026-12-12 10:00:23.826, closedTime=2026-12-12 10:00:26.081}
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+}
+
+[gateway-http-134] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR MacBook-Pro-de-Hugo-47-8081 (HttpConnectTimeoutException) -> grupo de 3 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 3 instancias
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+}
+
+[gw-hugoamador.event-5] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+	Member [192.168.137.47]:5701 - 8d70fa7b-b976-4413-8515-22642a7e2c0a
+}
+
+[gw-hugoamador.internal-9] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:8d70fa7b-b976-4413-8515-22642a7e2c0a, server version: 5.5.0, local address: /192.168.137.1:52659
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+	Member [192.168.137.47]:5701 - 8d70fa7b-b976-4413-8515-22642a7e2c0a - connected
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY Air-de-Amai-2-133-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY MacBook-Pro-de-Hugo-47-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY fedora-40-8081 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 4 instancias
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=6, channel=NioChannel{/192.168.137.1:52659->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=8d70fa7b-b976-4413-8515-22642a7e2c0a, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:03:11.810, lastWriteTime=2026-12-12 10:03:11.773, closedTime=2026-12-12 10:03:13.955} closed. Reason: Connection closed by the other side
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:8d70fa7b-b976-4413-8515-22642a7e2c0a, connection: ClientConnection{alive=false, connectionId=6, channel=NioChannel{/192.168.137.1:52659->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=8d70fa7b-b976-4413-8515-22642a7e2c0a, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:03:11.810, lastWriteTime=2026-12-12 10:03:11.773, closedTime=2026-12-12 10:03:13.955}
+[gw-hugoamador.event-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+}
+
+[gateway-http-123] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR MacBook-Pro-de-Hugo-47-8081 (HttpConnectTimeoutException) -> grupo de 3 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 3 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+}
+
+[gw-hugoamador.event-3] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+	Member [192.168.137.47]:5701 - 42a04487-0ab9-44e5-a55c-2dab5b871686
+}
+
+[gw-hugoamador.internal-7] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:42a04487-0ab9-44e5-a55c-2dab5b871686, server version: 5.5.0, local address: /192.168.137.1:59224
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538 - connected
+	Member [192.168.137.47]:5701 - 42a04487-0ab9-44e5-a55c-2dab5b871686 - connected
+}
+
+[hz.gw-hugoamador.IO.thread-in-1] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=3, channel=NioChannel{/192.168.137.1:53159->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=a5309a95-6e5d-4490-af40-670b7ee6e538, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:06:00.508, lastWriteTime=2026-12-12 10:06:00.485, closedTime=2026-12-12 10:06:02.795} closed. Reason: Exception in ClientConnection{alive=true, connectionId=3, channel=NioChannel{/192.168.137.1:53159->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=a5309a95-6e5d-4490-af40-670b7ee6e538, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:06:00.508, lastWriteTime=2026-12-12 10:06:00.485, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.59]:5701:a5309a95-6e5d-4490-af40-670b7ee6e538, connection: ClientConnection{alive=false, connectionId=3, channel=NioChannel{/192.168.137.1:53159->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=a5309a95-6e5d-4490-af40-670b7ee6e538, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:06:00.508, lastWriteTime=2026-12-12 10:06:00.485, closedTime=2026-12-12 10:06:02.795}
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=7, channel=NioChannel{/192.168.137.1:59224->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=42a04487-0ab9-44e5-a55c-2dab5b871686, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:06:01.553, lastWriteTime=2026-12-12 10:06:01.524, closedTime=2026-12-12 10:06:02.843} closed. Reason: Connection closed by the other side
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:42a04487-0ab9-44e5-a55c-2dab5b871686, connection: ClientConnection{alive=false, connectionId=7, channel=NioChannel{/192.168.137.1:59224->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=42a04487-0ab9-44e5-a55c-2dab5b871686, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:06:01.553, lastWriteTime=2026-12-12 10:06:01.524, closedTime=2026-12-12 10:06:02.843}
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - a5309a95-6e5d-4490-af40-670b7ee6e538
+}
+
+[gateway-http-243] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR hugoamador-59-8081 (HttpConnectTimeoutException) -> grupo de 3 instancias
+[gateway-http-131] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR MacBook-Pro-de-Hugo-47-8081 (HttpConnectTimeoutException) -> grupo de 2 instancias
+[gw-hugoamador.internal-7] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 42a04487-0ab9-44e5-a55c-2dab5b871686, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-8] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member a5309a95-6e5d-4490-af40-670b7ee6e538, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 2 instancias
+[gw-hugoamador.internal-10] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member a5309a95-6e5d-4490-af40-670b7ee6e538, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT hugoamador-59-8081 (LEFT_REGISTRY) -> grupo de 2 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+}
+
+[gw-hugoamador.event-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - 2a20d799-b5d4-4843-9035-1ca2fa60f210
+}
+
+[gw-hugoamador.internal-9] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:2a20d799-b5d4-4843-9035-1ca2fa60f210, server version: 5.5.0, local address: /192.168.137.1:57890
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 3 instancias
+[gw-hugoamador.event-5] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - 2a20d799-b5d4-4843-9035-1ca2fa60f210
+	Member [192.168.137.59]:5701 - b09b96cd-85dc-45e3-91d7-dcd1a2e14e96
+}
+
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.59]:5701:b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, server version: 5.5.0, local address: /192.168.137.1:57919
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-59-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.47]:5701 - 2a20d799-b5d4-4843-9035-1ca2fa60f210 - connected
+	Member [192.168.137.59]:5701 - b09b96cd-85dc-45e3-91d7-dcd1a2e14e96 - connected
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY Air-de-Amai-2-133-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY fedora-40-8081 (INDEX_NOT_LOADED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 4 instancias
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=8, channel=NioChannel{/192.168.137.1:57890->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=2a20d799-b5d4-4843-9035-1ca2fa60f210, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:08:47.120, lastWriteTime=2026-12-12 10:08:47.091, closedTime=2026-12-12 10:08:49.797} closed. Reason: Connection closed by the other side
+[hz.gw-hugoamador.IO.thread-in-1] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:2a20d799-b5d4-4843-9035-1ca2fa60f210, connection: ClientConnection{alive=false, connectionId=8, channel=NioChannel{/192.168.137.1:57890->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=2a20d799-b5d4-4843-9035-1ca2fa60f210, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:08:47.120, lastWriteTime=2026-12-12 10:08:47.091, closedTime=2026-12-12 10:08:49.797}
+[hz.gw-hugoamador.IO.thread-in-2] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=9, channel=NioChannel{/192.168.137.1:57919->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:08:48.176, lastWriteTime=2026-12-12 10:08:48.142, closedTime=2026-12-12 10:08:49.929} closed. Reason: Exception in ClientConnection{alive=true, connectionId=9, channel=NioChannel{/192.168.137.1:57919->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:08:48.176, lastWriteTime=2026-12-12 10:08:48.142, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-2
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.59]:5701:b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, connection: ClientConnection{alive=false, connectionId=9, channel=NioChannel{/192.168.137.1:57919->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:08:48.176, lastWriteTime=2026-12-12 10:08:48.142, closedTime=2026-12-12 10:08:49.929}
+[gateway-http-128] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR hugoamador-59-8081 (IOException) -> grupo de 3 instancias
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - b09b96cd-85dc-45e3-91d7-dcd1a2e14e96
+}
+
+[gateway-http-124] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR MacBook-Pro-de-Hugo-47-8081 (HttpConnectTimeoutException) -> grupo de 2 instancias
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.event-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 2 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT fedora-40-8081 (LEFT_REGISTRY) -> grupo de 1 instancias
+[gw-hugoamador.internal-8] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member b09b96cd-85dc-45e3-91d7-dcd1a2e14e96, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED fedora-40-8081 (NOT_CHECKED) -> grupo de 1 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT hugoamador-59-8081 (LEFT_REGISTRY) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 2 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+}
+
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - 162eb99f-45cf-4b2b-8bae-14853c0b3188
+}
+
+[gw-hugoamador.internal-5] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:162eb99f-45cf-4b2b-8bae-14853c0b3188, server version: 5.5.0, local address: /192.168.137.1:51063
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 3 instancias
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - 162eb99f-45cf-4b2b-8bae-14853c0b3188
+	Member [192.168.137.59]:5701 - 421c44d9-b018-4685-a4fa-f7b815590eb5
+}
+
+[gw-hugoamador.internal-10] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.59]:5701:421c44d9-b018-4685-a4fa-f7b815590eb5, server version: 5.5.0, local address: /192.168.137.1:51114
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-59-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.47]:5701 - 162eb99f-45cf-4b2b-8bae-14853c0b3188 - connected
+	Member [192.168.137.59]:5701 - 421c44d9-b018-4685-a4fa-f7b815590eb5 - connected
+}
+
+[gateway-http-189] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR Air-de-Amai-2-133-8081 (HttpTimeoutException) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing UNREACHABLE fedora-40-8081 (HttpTimeoutException) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 4 instancias
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=10, channel=NioChannel{/192.168.137.1:51063->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=162eb99f-45cf-4b2b-8bae-14853c0b3188, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:11:33.832, lastWriteTime=2026-12-12 10:11:33.817, closedTime=2026-12-12 10:11:34.557} closed. Reason: Connection closed by the other side
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:162eb99f-45cf-4b2b-8bae-14853c0b3188, connection: ClientConnection{alive=false, connectionId=10, channel=NioChannel{/192.168.137.1:51063->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=162eb99f-45cf-4b2b-8bae-14853c0b3188, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:11:33.832, lastWriteTime=2026-12-12 10:11:33.817, closedTime=2026-12-12 10:11:34.557}
+[hz.gw-hugoamador.IO.thread-in-2] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=11, channel=NioChannel{/192.168.137.1:51114->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=421c44d9-b018-4685-a4fa-f7b815590eb5, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:11:31.181, lastWriteTime=2026-12-12 10:11:34.321, closedTime=2026-12-12 10:11:34.672} closed. Reason: Exception in ClientConnection{alive=true, connectionId=11, channel=NioChannel{/192.168.137.1:51114->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=421c44d9-b018-4685-a4fa-f7b815590eb5, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:11:31.181, lastWriteTime=2026-12-12 10:11:34.321, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-2
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.59]:5701:421c44d9-b018-4685-a4fa-f7b815590eb5, connection: ClientConnection{alive=false, connectionId=11, channel=NioChannel{/192.168.137.1:51114->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=421c44d9-b018-4685-a4fa-f7b815590eb5, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:11:31.181, lastWriteTime=2026-12-12 10:11:34.321, closedTime=2026-12-12 10:11:34.672}
+[gw-hugoamador.event-1] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - 421c44d9-b018-4685-a4fa-f7b815590eb5
+}
+
+[gateway-http-124] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR hugoamador-59-8081 (HttpConnectTimeoutException) -> grupo de 3 instancias
+[gateway-http-212] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR MacBook-Pro-de-Hugo-47-8081 (HttpConnectTimeoutException) -> grupo de 2 instancias
+[gw-hugoamador.internal-8] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 162eb99f-45cf-4b2b-8bae-14853c0b3188, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.47:5701
+[gw-hugoamador.internal-5] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 421c44d9-b018-4685-a4fa-f7b815590eb5, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.event-3] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 2 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT fedora-40-8081 (LEFT_REGISTRY) -> grupo de 1 instancias
+[gw-hugoamador.internal-3] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 421c44d9-b018-4685-a4fa-f7b815590eb5, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED fedora-40-8081 (NOT_CHECKED) -> grupo de 1 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT hugoamador-59-8081 (LEFT_REGISTRY) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 2 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+}
+
+[gw-hugoamador.event-5] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5
+}
+
+[gw-hugoamador.internal-8] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.47]:5701:b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5, server version: 5.5.0, local address: /192.168.137.1:54732
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED MacBook-Pro-de-Hugo-47-8081 (NOT_CHECKED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 3 instancias
+[gw-hugoamador.event-3] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+}
+
+[gw-hugoamador.internal-5] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.59]:5701:5dd8e283-e5ed-4897-b69b-93eb1697c252, server version: 5.5.0, local address: /192.168.137.1:54760
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-59-8081 (NOT_CHECKED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-59-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.internal-3] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.47]:5701 - b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5 - connected
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 - connected
+}
+
+[gateway-http-155] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR Air-de-Amai-2-133-8081 (HttpTimeoutException) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 4 instancias
+[gateway-http-181] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing REMOVED_AFTER_ERROR Air-de-Amai-2-133-8081 (HttpTimeoutException) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 4 instancias
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [5] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.47]:5701 - b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb
+}
+
+[gw-hugoamador.internal-8] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Authenticated with server [192.168.137.1]:5701:873a5027-f5b4-4459-9afd-5244fc32d7eb, server version: 5.5.0, local address: /192.168.137.1:55272
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED hugoamador-1-8081 (NOT_CHECKED) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-1-8081 (OK) -> grupo de 5 instancias
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [5] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.47]:5701 - b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5 - connected
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 - connected
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb - connected
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY hugoamador-1-8081 (INDEX_NOT_LOADED) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY MacBook-Pro-de-Hugo-47-8081 (INDEX_NOT_LOADED) -> grupo de 3 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY hugoamador-1-8081 (OK) -> grupo de 4 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY MacBook-Pro-de-Hugo-47-8081 (OK) -> grupo de 5 instancias
+[hz.gw-hugoamador.IO.thread-in-2] INFO com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=12, channel=NioChannel{/192.168.137.1:54732->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:19:19.944, lastWriteTime=2026-12-12 10:19:19.930, closedTime=2026-12-12 10:19:21.028} closed. Reason: Connection closed by the other side
+[hz.gw-hugoamador.IO.thread-in-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.47]:5701:b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5, connection: ClientConnection{alive=false, connectionId=12, channel=NioChannel{/192.168.137.1:54732->/192.168.137.47:5701}, remoteAddress=[192.168.137.47]:5701, remoteUuid=b7f8ff75-5ffe-48b6-a5c4-4df01a66c4a5, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:19:19.944, lastWriteTime=2026-12-12 10:19:19.930, closedTime=2026-12-12 10:19:21.028}
+[gw-hugoamador.event-2] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb
+}
+
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT MacBook-Pro-de-Hugo-47-8081 (LEFT_REGISTRY) -> grupo de 4 instancias
+[hz.gw-hugoamador.IO.thread-in-0] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=13, channel=NioChannel{/192.168.137.1:54760->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=5dd8e283-e5ed-4897-b69b-93eb1697c252, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:19:22.158, lastWriteTime=2026-12-12 10:19:25.949, closedTime=2026-12-12 10:19:26.491} closed. Reason: Exception in ClientConnection{alive=true, connectionId=13, channel=NioChannel{/192.168.137.1:54760->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=5dd8e283-e5ed-4897-b69b-93eb1697c252, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:19:22.158, lastWriteTime=2026-12-12 10:19:25.949, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-0
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-0] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.59]:5701:5dd8e283-e5ed-4897-b69b-93eb1697c252, connection: ClientConnection{alive=false, connectionId=13, channel=NioChannel{/192.168.137.1:54760->/192.168.137.59:5701}, remoteAddress=[192.168.137.59]:5701, remoteUuid=5dd8e283-e5ed-4897-b69b-93eb1697c252, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:19:22.158, lastWriteTime=2026-12-12 10:19:25.949, closedTime=2026-12-12 10:19:26.491}
+[gw-hugoamador.internal-1] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [4] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.59]:5701 - 5dd8e283-e5ed-4897-b69b-93eb1697c252 - connected
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb - connected
+}
+
+[gw-hugoamador.internal-9] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 5dd8e283-e5ed-4897-b69b-93eb1697c252, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb
+}
+
+[gw-hugoamador.internal-2] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 5dd8e283-e5ed-4897-b69b-93eb1697c252, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connect timed out to address /192.168.137.59:5701
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT fedora-40-8081 (LEFT_REGISTRY) -> grupo de 3 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT hugoamador-59-8081 (LEFT_REGISTRY) -> grupo de 2 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing DISCOVERED fedora-40-8081 (NOT_CHECKED) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 3 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [3] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+	Member [192.168.137.1]:5701 - 873a5027-f5b4-4459-9afd-5244fc32d7eb - connected
+}
+
+[hz.gw-hugoamador.IO.thread-in-2] WARN com.hazelcast.client.impl.connection.tcp.TcpClientConnection - gw-hugoamador [stage3-a] [5.5.0] ClientConnection{alive=false, connectionId=14, channel=NioChannel{/192.168.137.1:55272->/192.168.137.1:5701}, remoteAddress=[192.168.137.1]:5701, remoteUuid=873a5027-f5b4-4459-9afd-5244fc32d7eb, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:25:13.827, lastWriteTime=2026-12-12 10:25:13.826, closedTime=2026-12-12 10:25:16.394} closed. Reason: Exception in ClientConnection{alive=true, connectionId=14, channel=NioChannel{/192.168.137.1:55272->/192.168.137.1:5701}, remoteAddress=[192.168.137.1]:5701, remoteUuid=873a5027-f5b4-4459-9afd-5244fc32d7eb, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:25:13.827, lastWriteTime=2026-12-12 10:25:13.826, closedTime=never}, thread=hz.gw-hugoamador.IO.thread-in-2
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.gw-hugoamador.IO.thread-in-2] INFO com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Removed connection to endpoint: [192.168.137.1]:5701:873a5027-f5b4-4459-9afd-5244fc32d7eb, connection: ClientConnection{alive=false, connectionId=14, channel=NioChannel{/192.168.137.1:55272->/192.168.137.1:5701}, remoteAddress=[192.168.137.1]:5701, remoteUuid=873a5027-f5b4-4459-9afd-5244fc32d7eb, clusterUuid=0f5bad53-4575-4a20-8871-7739fa5ac0c1, lastReadTime=2026-12-12 10:25:13.827, lastWriteTime=2026-12-12 10:25:13.826, closedTime=2026-12-12 10:25:16.394}
+[gw-hugoamador.internal-2] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 873a5027-f5b4-4459-9afd-5244fc32d7eb, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.internal-4] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 873a5027-f5b4-4459-9afd-5244fc32d7eb, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.internal-1] WARN com.hazelcast.client.impl.connection.ClientConnectionManager - gw-hugoamador [stage3-a] [5.5.0] Could not connect to member 873a5027-f5b4-4459-9afd-5244fc32d7eb, reason com.hazelcast.core.HazelcastException: java.io.IOException: Connection refused: getsockopt to address /192.168.137.1:5701
+[gw-hugoamador.event-4] INFO com.hazelcast.client.impl.spi.ClientClusterService - gw-hugoamador [stage3-a] [5.5.0] 
+
+Members [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing UNREACHABLE hugoamador-1-8081 (HttpConnectTimeoutException) -> grupo de 2 instancias
+[discovery] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing LEFT hugoamador-1-8081 (LEFT_REGISTRY) -> grupo de 2 instancias
+[gw-hugoamador.internal-2] INFO com.hazelcast.client.util.ClientConnectivityLogger - gw-hugoamador [stage3-a] [5.5.0] 
+
+Client Connectivity [2] {
+	Member [192.168.137.40]:5701 - 2109a756-a76c-44a0-b484-c7fd3165f8ad - connected
+	Member [192.168.137.133]:5701 - d6c536f3-9942-4490-867b-acd9e48ff692 - connected
+}
+
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY fedora-40-8081 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY fedora-40-8081 (OK) -> grupo de 2 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing NOT_READY Air-de-Amai-2-133-8081 (INDEX_NOT_LOADED) -> grupo de 1 instancias
+[health-check] INFO es.ulpgc.bigdata.searchengine.gateway.RoutingLog - routing READY Air-de-Amai-2-133-8081 (OK) -> grupo de 2 instancias

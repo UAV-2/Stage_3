@@ -1,0 +1,365 @@
+===== Fri Dec 11 13:41:44 GMTST 2026 start-worker hugoamador-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 (diseño B) en http://192.168.1.47:8081: uniéndose al clúster stage3-b con [192.168.1.47]
+Dec 11, 2026 1:41:44 PM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.1.47, 192.168.1.47]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Using public address: [192.168.1.47]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.1.47]:5701 [stage3-b] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-b] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-b] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.1.47]:5701
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-b] [5.5.0] Cluster name: stage3-b
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-b] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5701 [stage3-b] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.1.47]:5701 [stage3-b] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.1.47]:5701 [stage3-b] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.1.47]:5701 [stage3-b] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-b] [5.5.0] [192.168.1.47]:5701 is STARTING
+[hz.hugoamador-8081.cached.thread-2] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-b] [5.5.0] [192.168.1.47]:5702 is added to the blacklist.
+[hz.hugoamador-8081.cached.thread-1] INFO com.hazelcast.internal.cluster.impl.TcpIpJoiner - [192.168.1.47]:5701 [stage3-b] [5.5.0] [192.168.1.47]:5703 is added to the blacklist.
+[main] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-b] [5.5.0] 
+
+Members {size:1, ver:1} [
+	Member [192.168.1.47]:5701 - 8624eae8-068d-4f43-a004-8ecd688bdd10 this
+]
+
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5701 [stage3-b] [5.5.0] [192.168.1.47]:5701 is STARTED
+[main] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.1.47]:5701 [stage3-b] [5.5.0] Initializing cluster partition table arrangement...
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@1697f2b3{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@7e7fe6d{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@69afa141{STARTING}[11.0.24,sto=0] @3877ms
+[main] INFO io.javalin.Javalin - Javalin started in 63ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-8081: [ingest, index, search]
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8081 listo; roles [ingest, index, search]
+[hz.hugoamador-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.1.47:5701 and /192.168.1.47:50633
+[hz.hugoamador-8081.generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5701 [stage3-b] [5.5.0] 
+
+Members {size:2, ver:2} [
+	Member [192.168.1.47]:5701 - 8624eae8-068d-4f43-a004-8ecd688bdd10 this
+	Member [192.168.1.47]:5702 - c7dd23aa-d4c4-4099-8f2e-e0ff90f03063
+]
+
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-b] [5.5.0] Repartitioning cluster data. Migration tasks count: 271
+[hz.hugoamador-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.1.47]:5701 [stage3-b] [5.5.0] All migration tasks have been completed. (repartitionTime=Fri Dec 11 13:41:52 WET 2026, plannedMigrations=271, completedMigrations=271, remainingMigrations=0, totalCompletedMigrations=271)
+[hz.hugoamador-8081.generic-operation.thread-11] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.1.47]:5701 [stage3-b] [5.5.0] Received auth from Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50638, qualifier=null, endpoint=[192.168.1.47]:50638, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, client name: gw-hugoamador, client version: 5.5.0
+[hz.hugoamador-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 2: 6 libros nuevos, 0 ya estaban
+[hz.hugoamador-8081.IO.thread-in-1] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5701 [stage3-b] [5.5.0] Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50638, qualifier=null, endpoint=[192.168.1.47]:50638, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Exception in Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50638, qualifier=null, endpoint=[192.168.1.47]:50638, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=true, connectionType=JVM, planeIndex=-1], thread=hz.hugoamador-8081.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-8081.event-5] INFO com.hazelcast.client.impl.ClientEndpointManager - [192.168.1.47]:5701 [stage3-b] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=2, /192.168.1.47:5701->/192.168.1.47:50638, qualifier=null, endpoint=[192.168.1.47]:50638, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, clientName=gw-hugoamador, authenticated=true, clientVersion=5.5.0, creationTime=1796996515248, latest clientAttributes=lastStatisticsCollectionTime=1796996515299,enterprise=false,clientType=JVM,clientVersion=5.5.0,clusterConnectionTimestamp=1796996515235,clientAddress=192.168.1.47,clientName=gw-hugoamador,credentials.principal=null,os.committedVirtualMemorySize=0,os.freePhysicalMemorySize=17877557248,os.freeSwapSpaceSize=0,os.maxFileDescriptorCount=0,os.openFileDescriptorCount=0,os.processCpuTime=0,os.systemLoadAverage=-1.0,os.totalPhysicalMemorySize=34028589056,os.totalSwapSpaceSize=0,runtime.availableProcessors=28,runtime.freeMemory=23361360,runtime.maxMemory=536870912,runtime.totalMemory=40894464,runtime.uptime=895,runtime.usedMemory=17533104, labels=[]}
+===== Sat Dec 12 10:39:48 GMTST 2026 start-worker hugoamador-1-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-1-8081 (diseño B) en http://192.168.137.1:8081: uniéndose al clúster stage3-b con [192.168.137.1, 192.168.137.40, 192.168.137.133, 192.168.137.59, 192.168.137.47]
+Dec 12, 2026 10:39:48 AM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.137.1, 192.168.137.1]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Using public address: [192.168.137.1]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.137.1]:5701
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Cluster name: stage3-b
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.137.1]:5701 [stage3-b] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.137.1]:5701 [stage3-b] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.137.1]:5701 [stage3-b] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.137.1]:5701 [stage3-b] [5.5.0] [192.168.137.1]:5701 is STARTING
+[hz.hugoamador-1-8081.IO.thread-in-1] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.137.1:51596 and /192.168.137.40:5701
+[hz.hugoamador-1-8081.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.137.1:51595 and /192.168.137.133:5701
+[hz.hugoamador-1-8081.generic-operation.thread-5] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+
+Members {size:3, ver:3} [
+	Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc
+	Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+	Member [192.168.137.1]:5701 - ac9e6979-b07d-42b5-aecd-cd2e13c0c47c this
+]
+
+[hz.hugoamador-1-8081.generic-operation.thread-9] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-12] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.137.1]:5701 [stage3-b] [5.5.0] [192.168.137.1]:5701 is STARTED
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@4ed4a7e4{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@77681ce4{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@77c233af{STARTING}[11.0.24,sto=0] @1049ms
+[main] INFO io.javalin.Javalin - Javalin started in 83ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 724 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-1-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.137.1]:5701 [stage3-b] [5.5.0] Received auth from Connection[id=3, /192.168.137.1:5701->/192.168.137.1:51604, qualifier=null, endpoint=[192.168.137.1]:51604, remoteUuid=69cff8f1-5ec1-4d86-bd0c-19b1c3f3243d, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 69cff8f1-5ec1-4d86-bd0c-19b1c3f3243d, client name: gw-hugoamador, client version: 5.5.0
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-1-8081: [ingest, index, search]
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-1-8081 listo; roles [ingest, index, search]
+[search-audit] INFO es.ulpgc.bigdata.searchengine.worker.store.DocumentStore - Recuperados 1 libros desde C:\Users\hugoa\Downloads\entrega_stage3\stage_3\data\b-8081\documents
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.operations.SplitBrainMergeValidationOp - [192.168.137.1]:5701 [stage3-b] [5.5.0] Ignoring join check from [192.168.137.40]:5701, because this node is not master...
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.operations.SplitBrainMergeValidationOp - [192.168.137.1]:5701 [stage3-b] [5.5.0] A split-brain merge validation request was received, but the current member is not a master. The master address will be sent to the request source ([192.168.137.40]:5701)
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 2: 7 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 4: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 6: 6 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 10: 6 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 12: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 16: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 19: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 7 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 24: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 26: 6 libros nuevos, 0 ya estaban
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 4: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 6: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 9: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 12: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 18: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 23: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 26: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 30: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 34: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 35: 1 libros nuevos, 0 ya estaban
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 4: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 6: 9 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 8: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 10: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 11: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 6 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 17: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 21: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 23: 8 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 26: 6 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 29: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 30: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 31: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 32: 1 libros nuevos, 0 ya estaban
+===== Sat Dec 12 11:00:57 GMTST 2026 start-worker hugoamador-1-8081 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-1-8081 (diseño B) en http://192.168.137.1:8081: uniéndose al clúster stage3-b con [192.168.137.1, 192.168.137.40, 192.168.137.133, 192.168.137.59, 192.168.137.47]
+Dec 12, 2026 11:00:57 AM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.137.1, 192.168.137.1]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Using public address: [192.168.137.1]:5701
+[main] INFO com.hazelcast.system.logo - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.137.1]:5701
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Cluster name: stage3-b
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.137.1]:5701 [stage3-b] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.137.1]:5701 [stage3-b] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.137.1]:5701 [stage3-b] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.137.1]:5701 [stage3-b] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.137.1]:5701 [stage3-b] [5.5.0] [192.168.137.1]:5701 is STARTING
+[hz.hugoamador-1-8081.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.137.1:50091 and /192.168.137.40:5701
+[hz.hugoamador-1-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.137.1:50083 and /192.168.137.59:5701
+[hz.hugoamador-1-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.137.1:50080 and /192.168.137.47:5701
+[hz.hugoamador-1-8081.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.137.1:50087 and /192.168.137.133:5701
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+
+Members {size:5, ver:13} [
+	Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc
+	Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+	Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8
+	Member [192.168.137.47]:5701 - 5a7c236d-c9fb-49a2-bcc8-b9c9910caa9c
+	Member [192.168.137.1]:5701 - eb30216a-4651-40d8-b5f8-0ba8363a3203 this
+]
+
+[hz.hugoamador-1-8081.generic-operation.thread-9] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-11] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-1] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-13] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-5] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.137.1]:5701 [stage3-b] [5.5.0] [192.168.137.1]:5701 is STARTED
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-1-8081.generic-operation.thread-10] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] The address ([192.168.137.40]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@4ed4a7e4{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@77681ce4{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@77c233af{STARTING}[11.0.24,sto=0] @1165ms
+[main] INFO io.javalin.Javalin - Javalin started in 91ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8081/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 724 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-1-8081) escuchando en el puerto 8081 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-1-8081: [ingest, index, search]
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-1-8081 listo; roles [ingest, index, search]
+[hz.hugoamador-1-8081.generic-operation.thread-3] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.137.1]:5701 [stage3-b] [5.5.0] Received auth from Connection[id=5, /192.168.137.1:5701->/192.168.137.1:50095, qualifier=null, endpoint=[192.168.137.1]:50095, remoteUuid=69cff8f1-5ec1-4d86-bd0c-19b1c3f3243d, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 69cff8f1-5ec1-4d86-bd0c-19b1c3f3243d, client name: gw-hugoamador, client version: 5.5.0
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 6: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 11: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 13: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 17: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 19: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 22: 3 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 26: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 28: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 31: 2 libros nuevos, 0 ya estaban
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 5: 6 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 7: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 10: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 14: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 18: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 22: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 26: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 32: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 37: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 43: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 44: 1 libros nuevos, 0 ya estaban
+[hz.hugoamador-1-8081.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-1-8081
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 4: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 7: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 9: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 15: 1 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 20: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 27: 2 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 31: 5 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 35: 4 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 38: 3 libros nuevos, 0 ya estaban
+[hz.hugoamador-1-8081.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connection[id=4, /192.168.137.1:50080->/192.168.137.47:5701, qualifier=null, endpoint=[192.168.137.47]:5701, remoteUuid=5a7c236d-c9fb-49a2-bcc8-b9c9910caa9c, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Connection closed by the other side
+[hz.hugoamador-1-8081.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connecting to /192.168.137.47:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.137.1]:5701 [stage3-b] [5.5.0] Storing snapshot of partition assignments while removing UUID 5a7c236d-c9fb-49a2-bcc8-b9c9910caa9c
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+
+Members {size:4, ver:14} [
+	Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc
+	Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+	Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8
+	Member [192.168.137.1]:5701 - eb30216a-4651-40d8-b5f8-0ba8363a3203 this
+]
+
+[hz.hugoamador-1-8081.cached.thread-12] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Committing/rolling-back live transactions of [192.168.137.47]:5701, UUID: 5a7c236d-c9fb-49a2-bcc8-b9c9910caa9c
+[hz.hugoamador-1-8081.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Could not connect to: /192.168.137.47:5701. Reason: IOException[Connection refused: getsockopt to address /192.168.137.47:5701]
+[hz.hugoamador-1-8081.IO.thread-in-3] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connection[id=2, /192.168.137.1:50091->/192.168.137.40:5701, qualifier=null, endpoint=[192.168.137.40]:5701, remoteUuid=c5508b81-e588-440e-bc31-76286e2c93fc, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Connection closed by the other side
+[hz.hugoamador-1-8081.cached.thread-13] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connecting to /192.168.137.40:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.cached.thread-13] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Could not connect to: /192.168.137.40:5701. Reason: IOException[Connection refused: getsockopt to address /192.168.137.40:5701]
+[hz.hugoamador-1-8081.cached.thread-13] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connecting to /192.168.137.40:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.cached.thread-13] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Could not connect to: /192.168.137.40:5701. Reason: IOException[Connection refused: getsockopt to address /192.168.137.40:5701]
+[hz.hugoamador-1-8081.InvocationMonitorThread] INFO com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor - [192.168.137.1]:5701 [stage3-b] [5.5.0] Invocations:7 timeouts:0 backup-timeouts:2 member-left: 0
+[hz.hugoamador-1-8081.cached.thread-13] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] This node does not have a connection to Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc
+[hz.hugoamador-1-8081.cached.thread-13] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Suspecting Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc because it has not sent any heartbeats since 2026-12-12 11:09:33.530. Now: 2026-12-12 11:09:44.319, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.cached.thread-13] WARN com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc is suspected to be dead for reason: Suspecting Member [192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc because it has not sent any heartbeats since 2026-12-12 11:09:33.530. Now: 2026-12-12 11:09:44.319, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] WARN com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Mastership of [192.168.137.133]:5701 is accepted. Response: MembersView{version=14, members=[MemberInfo{address=[192.168.137.133]:5701, uuid=c7525a36-ed08-48de-ba51-76940530c548, cpMemberUUID=null, liteMember=false, memberListJoinVersion=2}, MemberInfo{address=[192.168.137.59]:5701, uuid=2021401b-33fe-4e13-8ab0-9376a48066f8, cpMemberUUID=null, liteMember=false, memberListJoinVersion=5}, MemberInfo{address=[192.168.137.1]:5701, uuid=eb30216a-4651-40d8-b5f8-0ba8363a3203, cpMemberUUID=null, liteMember=false, memberListJoinVersion=13}]}
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.137.1]:5701 [stage3-b] [5.5.0] Storing snapshot of partition assignments while removing UUID c5508b81-e588-440e-bc31-76286e2c93fc
+[hz.hugoamador-1-8081.cached.thread-15] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Committing/rolling-back live transactions of [192.168.137.40]:5701, UUID: c5508b81-e588-440e-bc31-76286e2c93fc
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+
+Members {size:3, ver:15} [
+	Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+	Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8
+	Member [192.168.137.1]:5701 - eb30216a-4651-40d8-b5f8-0ba8363a3203 this
+]
+
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] WARN com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Mastership of [192.168.137.133]:5701 is accepted. Response: MembersView{version=15, members=[MemberInfo{address=[192.168.137.133]:5701, uuid=c7525a36-ed08-48de-ba51-76940530c548, cpMemberUUID=null, liteMember=false, memberListJoinVersion=2}, MemberInfo{address=[192.168.137.59]:5701, uuid=2021401b-33fe-4e13-8ab0-9376a48066f8, cpMemberUUID=null, liteMember=false, memberListJoinVersion=5}, MemberInfo{address=[192.168.137.1]:5701, uuid=eb30216a-4651-40d8-b5f8-0ba8363a3203, cpMemberUUID=null, liteMember=false, memberListJoinVersion=13}]}
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] WARN com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Following unknown addresses are found in partition table sent from master[[192.168.137.133]:5701]. (Probably they have recently joined or left the cluster.) {
+	[192.168.137.40]:5701 - c5508b81-e588-440e-bc31-76286e2c93fc
+}
+[hz.hugoamador-1-8081.IO.thread-in-1] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connection[id=1, /192.168.137.1:50083->/192.168.137.59:5701, qualifier=null, endpoint=[192.168.137.59]:5701, remoteUuid=2021401b-33fe-4e13-8ab0-9376a48066f8, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Exception in Connection[id=1, /192.168.137.1:50083->/192.168.137.59:5701, qualifier=null, endpoint=[192.168.137.59]:5701, remoteUuid=2021401b-33fe-4e13-8ab0-9376a48066f8, alive=true, connectionType=MEMBER, planeIndex=0], thread=hz.hugoamador-1-8081.IO.thread-in-1
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-1-8081.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connecting to /192.168.137.59:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.InvocationMonitorThread] INFO com.hazelcast.spi.impl.operationservice.impl.InvocationMonitor - [192.168.137.1]:5701 [stage3-b] [5.5.0] Invocations:7 timeouts:0 backup-timeouts:2 member-left: 0
+[hz.hugoamador-1-8081.cached.thread-5] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] This node does not have a connection to Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8
+[hz.hugoamador-1-8081.cached.thread-5] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Suspecting Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8 because it has not sent any heartbeats since 2026-12-12 11:09:48.905. Now: 2026-12-12 11:09:59.315, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.cached.thread-5] WARN com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8 is suspected to be dead for reason: Suspecting Member [192.168.137.59]:5701 - 2021401b-33fe-4e13-8ab0-9376a48066f8 because it has not sent any heartbeats since 2026-12-12 11:09:48.905. Now: 2026-12-12 11:09:59.315, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.cached.thread-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Could not connect to: /192.168.137.59:5701. Reason: IOException[Connect timed out to address /192.168.137.59:5701]
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.137.1]:5701 [stage3-b] [5.5.0] Storing snapshot of partition assignments while removing UUID 2021401b-33fe-4e13-8ab0-9376a48066f8
+[hz.hugoamador-1-8081.cached.thread-5] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Committing/rolling-back live transactions of [192.168.137.59]:5701, UUID: 2021401b-33fe-4e13-8ab0-9376a48066f8
+[hz.hugoamador-1-8081.priority-generic-operation.thread-0] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+
+Members {size:2, ver:16} [
+	Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+	Member [192.168.137.1]:5701 - eb30216a-4651-40d8-b5f8-0ba8363a3203 this
+]
+
+[hz.hugoamador-1-8081.IO.thread-in-2] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connection[id=3, /192.168.137.1:50087->/192.168.137.133:5701, qualifier=null, endpoint=[192.168.137.133]:5701, remoteUuid=c7525a36-ed08-48de-ba51-76940530c548, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Connection closed by the other side
+[hz.hugoamador-1-8081.cached.thread-9] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connecting to /192.168.137.133:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.cached.thread-9] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Could not connect to: /192.168.137.133:5701. Reason: IOException[Connection timed out: getsockopt to address /192.168.137.133:5701]
+[hz.hugoamador-1-8081.cached.thread-9] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Connecting to /192.168.137.133:5701, timeout: 10000, bind-any: true
+[hz.hugoamador-1-8081.cached.thread-14] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] This node does not have a connection to Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+[hz.hugoamador-1-8081.cached.thread-14] WARN com.hazelcast.internal.cluster.impl.ClusterHeartbeatManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Suspecting Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548 because it has not sent any heartbeats since 2026-12-12 11:10:15.630. Now: 2026-12-12 11:10:26.310, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.cached.thread-14] WARN com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548 is suspected to be dead for reason: Suspecting Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548 because it has not sent any heartbeats since 2026-12-12 11:10:15.630. Now: 2026-12-12 11:10:26.310, heartbeat timeout: 10000 ms, suspicion level: 1.00
+[hz.hugoamador-1-8081.cached.thread-14] INFO com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Starting mastership claim process...
+[hz.hugoamador-1-8081.cached.thread-14] INFO com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Local MembersView{version=16, members=[MemberInfo{address=[192.168.137.133]:5701, uuid=c7525a36-ed08-48de-ba51-76940530c548, cpMemberUUID=null, liteMember=false, memberListJoinVersion=2}, MemberInfo{address=[192.168.137.1]:5701, uuid=eb30216a-4651-40d8-b5f8-0ba8363a3203, cpMemberUUID=null, liteMember=false, memberListJoinVersion=13}]} with suspected members: [Member [192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548] and initial addresses to ask: []
+[hz.hugoamador-1-8081.cached.thread-3] INFO com.hazelcast.internal.partition.impl.PartitionStateManagerImpl - [192.168.137.1]:5701 [stage3-b] [5.5.0] Storing snapshot of partition assignments while removing UUID c7525a36-ed08-48de-ba51-76940530c548
+[hz.hugoamador-1-8081.cached.thread-10] INFO com.hazelcast.transaction.TransactionManagerService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Committing/rolling-back live transactions of [192.168.137.133]:5701, UUID: c7525a36-ed08-48de-ba51-76940530c548
+[hz.hugoamador-1-8081.cached.thread-3] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.137.1]:5701 [stage3-b] [5.5.0] 
+
+Members {size:1, ver:17} [
+	Member [192.168.137.1]:5701 - eb30216a-4651-40d8-b5f8-0ba8363a3203 this
+]
+
+[hz.hugoamador-1-8081.cached.thread-3] INFO com.hazelcast.internal.cluster.impl.MembershipManager - [192.168.137.1]:5701 [stage3-b] [5.5.0] Mastership is claimed with: MembersView{version=17, members=[MemberInfo{address=[192.168.137.1]:5701, uuid=eb30216a-4651-40d8-b5f8-0ba8363a3203, cpMemberUUID=null, liteMember=false, memberListJoinVersion=13}]}
+[hz.hugoamador-1-8081.migration] INFO com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Fetching partition tables from cluster to determine the most recent one... Local stamp: -4724246583967133158
+[hz.hugoamador-1-8081.migration] INFO com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Most recent partition table is determined.
+[hz.hugoamador-1-8081.migration] INFO com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Applying the most recent of partition state...
+[hz.hugoamador-1-8081.migration] WARN com.hazelcast.internal.partition.InternalPartitionService - [192.168.137.1]:5701 [stage3-b] [5.5.0] Following unknown addresses are found in partition table sent from master[[192.168.137.1]:5701]. (Probably they have recently joined or left the cluster.) {
+	[192.168.137.133]:5701 - c7525a36-ed08-48de-ba51-76940530c548
+}
+[hz.hugoamador-1-8081.migration] INFO com.hazelcast.internal.partition.impl.MigrationManagerImpl - [192.168.137.1]:5701 [stage3-b] [5.5.0] Partition balance is ok, no need to repartition.
+[hz.hugoamador-1-8081.cached.thread-9] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.137.1]:5701 [stage3-b] [5.5.0] Could not connect to: /192.168.137.133:5701. Reason: IOException[Connection refused: getsockopt to address /192.168.137.133:5701]

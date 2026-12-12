@@ -1,0 +1,4 @@
+[A-n4-crash1-r2-during] 40 libros en el diseño A con 4 miembros
+  ingesta: 98 libros (2 fallidos) en 0.7 s = 142.24 libros/s
+  buscables: 98 libros en 18.3 s = 5.35 libros/s; 600653 postings (2726 postings/s)
+  por worker: ingesta {Air-de-Amai-2-133-8081@192.168.137.133=23, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=21, fedora-40-8081@192.168.137.40=28, hugoamador-59-8081@192.168.137.59=26}, indexación {Air-de-Amai-2-133-8081@192.168.137.133=12, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=13, fedora-40-8081@192.168.137.40=27, hugoamador-59-8081@192.168.137.59=46}, tareas repetidas 0

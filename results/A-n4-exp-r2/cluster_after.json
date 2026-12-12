@@ -1,0 +1,554 @@
+{
+  "at": 1797068903318,
+  "cluster": {
+    "design": "A",
+    "cluster_name": "stage3-a",
+    "cluster_state": "ACTIVE",
+    "cluster_safe": true,
+    "members": [
+      {
+        "worker_id": "fedora-40-8081",
+        "address": "[192.168.137.40]:5701",
+        "uuid": "2109a756-a76c-44a0-b484-c7fd3165f8ad",
+        "local": true,
+        "partitions_owned": 68
+      },
+      {
+        "worker_id": "Air-de-Amai-2-133-8081",
+        "address": "[192.168.137.133]:5701",
+        "uuid": "d6c536f3-9942-4490-867b-acd9e48ff692",
+        "local": false,
+        "partitions_owned": 68
+      },
+      {
+        "worker_id": "hugoamador-59-8081",
+        "address": "[192.168.137.59]:5701",
+        "uuid": "a5309a95-6e5d-4490-af40-670b7ee6e538",
+        "local": false,
+        "partitions_owned": 68
+      },
+      {
+        "worker_id": "MacBook-Pro-de-Hugo-47-8081",
+        "address": "[192.168.137.47]:5701",
+        "uuid": "1d1c9ad3-270b-43b2-af2a-7687c70254f0",
+        "local": false,
+        "partitions_owned": 67
+      }
+    ],
+    "partitions": 271,
+    "backups": {
+      "index": 1,
+      "tasks": 2,
+      "documents": 1
+    },
+    "sizes": {
+      "metadata": 0,
+      "documents": 103,
+      "tasks": 203,
+      "segments": 37,
+      "postings_values": 0
+    },
+    "index": {
+      "version": 37,
+      "books_published": 103,
+      "segments": 37,
+      "updated_at": 1797068896263,
+      "updated_by": "fedora-40-8081"
+    }
+  },
+  "assignments": {
+    "Air-de-Amai-2-133-8081": "ingest,index,search",
+    "MacBook-Pro-de-Hugo-47-8081": "ingest,index,search",
+    "fedora-40-8081": "ingest,index,search",
+    "hugoamador-59-8081": "ingest,index,search"
+  },
+  "matrix": [
+    {
+      "worker_id": "Air-de-Amai-2-133-8081",
+      "host": "192.168.137.133",
+      "roles_now": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "index_done": 18,
+      "index_example_task": "index-14",
+      "ingest_done": 24,
+      "ingest_example_task": "ingest-13",
+      "search_served": 31244,
+      "search_example_request": "1797068878335 A-n4-exp-r2-c32-u7-745"
+    },
+    {
+      "worker_id": "MacBook-Pro-de-Hugo-47-8081",
+      "host": "192.168.137.47",
+      "roles_now": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "index_done": 23,
+      "index_example_task": "index-11",
+      "ingest_done": 23,
+      "ingest_example_task": "ingest-11",
+      "search_served": 31227,
+      "search_example_request": "1797068878369 A-n4-exp-r2-c32-u20-738"
+    },
+    {
+      "worker_id": "fedora-40-8081",
+      "host": "192.168.137.40",
+      "roles_now": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "index_done": 26,
+      "index_example_task": "index-1",
+      "ingest_done": 27,
+      "ingest_example_task": "ingest-17",
+      "search_served": 31269,
+      "search_example_request": "1797068878421 A-n4-exp-r2-c32-u17-717"
+    },
+    {
+      "worker_id": "hugoamador-59-8081",
+      "host": "192.168.137.59",
+      "roles_now": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "index_done": 36,
+      "index_example_task": "index-100",
+      "ingest_done": 24,
+      "ingest_example_task": "ingest-1",
+      "search_served": 31246,
+      "search_example_request": "1797068698710 A-n4-exp-r2-c32-u19-730"
+    }
+  ],
+  "tasks": {
+    "counts": {
+      "INDEX": {
+        "DONE": 103
+      },
+      "INGEST": {
+        "DONE": 98,
+        "FAILED": 2
+      }
+    },
+    "total": 203
+  },
+  "workers": {
+    "Air-de-Amai-2-133-8081": {
+      "service": "worker",
+      "replica_id": "Air-de-Amai-2-133-8081",
+      "status": "running",
+      "pid": 3131,
+      "port": 8081,
+      "http_threads": 32,
+      "uptime_s": 1119,
+      "heap_used_MB": 476,
+      "process_cpu_load": 0.006,
+      "worker_id": "Air-de-Amai-2-133-8081",
+      "host": "192.168.137.133",
+      "design": "A",
+      "roles": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "member_address": "[192.168.137.133]:5701",
+      "cluster_members": 4,
+      "source": "local:/Users/amaisuarez/stage3/cache (espera mínima 1000 ms)",
+      "ingest": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 83,
+        "errors": 0
+      },
+      "index": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 51,
+        "errors": 1,
+        "pending_publication": 0,
+        "publishes": 29,
+        "postings_published": 293561,
+        "last_published_version": 36,
+        "backend": "A: segmentos replicados en cada nodo de búsqueda (1388463 bytes publicados por este worker)"
+      },
+      "search": {
+        "design": "A (copia local completa)",
+        "local_version": 37,
+        "cluster_version": 37,
+        "books_searchable": 103,
+        "segments_loaded": 37,
+        "local_index_bytes": 2666689,
+        "bytes_downloaded": 9859375,
+        "segments_downloaded": 168,
+        "version_loaded_at": 1797068896242,
+        "last_error": null
+      },
+      "local_data": {
+        "documents": {
+          "owned_entries": 27,
+          "backup_entries": 24,
+          "owned_bytes": 21127749,
+          "backup_bytes": 12813289
+        },
+        "segments": {
+          "owned_entries": 5,
+          "backup_entries": 11,
+          "owned_bytes": 423780,
+          "backup_bytes": 894656
+        },
+        "metadata": {
+          "owned_entries": 0,
+          "backup_entries": 0,
+          "owned_bytes": 0,
+          "backup_bytes": 0
+        },
+        "tasks": {
+          "owned_entries": 54,
+          "backup_entries": 102,
+          "owned_bytes": 32778,
+          "backup_bytes": 62337
+        },
+        "postings": {
+          "owned_entries": 0,
+          "backup_entries": 0
+        }
+      },
+      "heap_max_MB": 2048
+    },
+    "MacBook-Pro-de-Hugo-47-8081": {
+      "service": "worker",
+      "replica_id": "MacBook-Pro-de-Hugo-47-8081",
+      "status": "running",
+      "pid": 8117,
+      "port": 8081,
+      "http_threads": 32,
+      "uptime_s": 1083,
+      "heap_used_MB": 429,
+      "process_cpu_load": 0.004,
+      "worker_id": "MacBook-Pro-de-Hugo-47-8081",
+      "host": "192.168.137.47",
+      "design": "A",
+      "roles": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "member_address": "[192.168.137.47]:5701",
+      "cluster_members": 4,
+      "source": "local:/Users/hugo/Downloads/stage3/cache (espera mínima 1000 ms)",
+      "ingest": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 74,
+        "errors": 2
+      },
+      "index": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 72,
+        "errors": 1,
+        "pending_publication": 0,
+        "publishes": 35,
+        "postings_published": 473830,
+        "last_published_version": 35,
+        "backend": "A: segmentos replicados en cada nodo de búsqueda (2195728 bytes publicados por este worker)"
+      },
+      "search": {
+        "design": "A (copia local completa)",
+        "local_version": 37,
+        "cluster_version": 37,
+        "books_searchable": 103,
+        "segments_loaded": 37,
+        "local_index_bytes": 2666689,
+        "bytes_downloaded": 10004849,
+        "segments_downloaded": 171,
+        "version_loaded_at": 1797068896370,
+        "last_error": null
+      },
+      "local_data": {
+        "documents": {
+          "owned_entries": 26,
+          "backup_entries": 21,
+          "owned_bytes": 14819586,
+          "backup_bytes": 12030867
+        },
+        "segments": {
+          "owned_entries": 10,
+          "backup_entries": 8,
+          "owned_bytes": 445463,
+          "backup_bytes": 455752
+        },
+        "metadata": {
+          "owned_entries": 0,
+          "backup_entries": 0,
+          "owned_bytes": 0,
+          "backup_bytes": 0
+        },
+        "tasks": {
+          "owned_entries": 58,
+          "backup_entries": 90,
+          "owned_bytes": 35398,
+          "backup_bytes": 54819
+        },
+        "postings": {
+          "owned_entries": 0,
+          "backup_entries": 0
+        }
+      },
+      "heap_max_MB": 2048
+    },
+    "fedora-40-8081": {
+      "service": "worker",
+      "replica_id": "fedora-40-8081",
+      "status": "running",
+      "pid": 374839,
+      "port": 8081,
+      "http_threads": 32,
+      "uptime_s": 1152,
+      "heap_used_MB": 216,
+      "process_cpu_load": 0.004,
+      "worker_id": "fedora-40-8081",
+      "host": "192.168.137.40",
+      "design": "A",
+      "roles": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "member_address": "[192.168.137.40]:5701",
+      "cluster_members": 4,
+      "source": "local:/home/varela/stage3/cache (espera mínima 1000 ms)",
+      "ingest": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 110,
+        "errors": 0
+      },
+      "index": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 91,
+        "errors": 0,
+        "pending_publication": 0,
+        "publishes": 53,
+        "postings_published": 452901,
+        "last_published_version": 37,
+        "backend": "A: segmentos replicados en cada nodo de búsqueda (2056706 bytes publicados por este worker)"
+      },
+      "search": {
+        "design": "A (copia local completa)",
+        "local_version": 37,
+        "cluster_version": 37,
+        "books_searchable": 103,
+        "segments_loaded": 37,
+        "local_index_bytes": 2666689,
+        "bytes_downloaded": 10004849,
+        "segments_downloaded": 171,
+        "version_loaded_at": 1797068896264,
+        "last_error": null
+      },
+      "local_data": {
+        "documents": {
+          "owned_entries": 21,
+          "backup_entries": 29,
+          "owned_bytes": 9401143,
+          "backup_bytes": 19458493
+        },
+        "segments": {
+          "owned_entries": 16,
+          "backup_entries": 5,
+          "owned_bytes": 1548841,
+          "backup_bytes": 346974
+        },
+        "metadata": {
+          "owned_entries": 0,
+          "backup_entries": 0,
+          "owned_bytes": 0,
+          "backup_bytes": 0
+        },
+        "tasks": {
+          "owned_entries": 51,
+          "backup_entries": 109,
+          "owned_bytes": 31097,
+          "backup_bytes": 66409
+        },
+        "postings": {
+          "owned_entries": 0,
+          "backup_entries": 0
+        }
+      },
+      "heap_max_MB": 2048
+    },
+    "hugoamador-59-8081": {
+      "service": "worker",
+      "replica_id": "hugoamador-59-8081",
+      "status": "running",
+      "pid": 11384,
+      "port": 8081,
+      "http_threads": 32,
+      "uptime_s": 1109,
+      "heap_used_MB": 419,
+      "process_cpu_load": 0.004,
+      "worker_id": "hugoamador-59-8081",
+      "host": "192.168.137.59",
+      "design": "A",
+      "roles": [
+        "ingest",
+        "index",
+        "search"
+      ],
+      "member_address": "[192.168.137.59]:5701",
+      "cluster_members": 4,
+      "source": "local:C:\\Users\\hugoa\\Downloads\\stage3_nodo\\stage3\\cache (espera mínima 1000 ms)",
+      "ingest": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 102,
+        "errors": 0
+      },
+      "index": {
+        "active": true,
+        "threads": 2,
+        "tasks_done": 157,
+        "errors": 0,
+        "pending_publication": 0,
+        "publishes": 53,
+        "postings_published": 956668,
+        "last_published_version": 32,
+        "backend": "A: segmentos replicados en cada nodo de búsqueda (4251272 bytes publicados por este worker)"
+      },
+      "search": {
+        "design": "A (copia local completa)",
+        "local_version": 37,
+        "cluster_version": 37,
+        "books_searchable": 103,
+        "segments_loaded": 37,
+        "local_index_bytes": 2666689,
+        "bytes_downloaded": 10004849,
+        "segments_downloaded": 171,
+        "version_loaded_at": 1797068716786,
+        "last_error": null
+      },
+      "local_data": {
+        "documents": {
+          "owned_entries": 29,
+          "backup_entries": 29,
+          "owned_bytes": 12739667,
+          "backup_bytes": 13785496
+        },
+        "segments": {
+          "owned_entries": 6,
+          "backup_entries": 13,
+          "owned_bytes": 254528,
+          "backup_bytes": 975230
+        },
+        "metadata": {
+          "owned_entries": 0,
+          "backup_entries": 0,
+          "owned_bytes": 0,
+          "backup_bytes": 0
+        },
+        "tasks": {
+          "owned_entries": 40,
+          "backup_entries": 105,
+          "owned_bytes": 24507,
+          "backup_bytes": 63995
+        },
+        "postings": {
+          "owned_entries": 0,
+          "backup_entries": 0
+        }
+      },
+      "heap_max_MB": 2048
+    }
+  },
+  "gateway_pool": {
+    "design": "A",
+    "cluster_name": "stage3-a",
+    "at": 1797068905758,
+    "registry_reachable": true,
+    "last_registry_read_at": 1797068904530,
+    "routing_pool": [
+      "Air-de-Amai-2-133-8081",
+      "MacBook-Pro-de-Hugo-47-8081",
+      "fedora-40-8081",
+      "hugoamador-59-8081"
+    ],
+    "instances": [
+      {
+        "worker_id": "Air-de-Amai-2-133-8081",
+        "host": "192.168.137.133",
+        "url": "http://192.168.137.133:8081",
+        "state": "READY",
+        "reason": "OK",
+        "index_version": 37,
+        "state_since": 1797068222536,
+        "last_check_at": 1797068904619,
+        "last_check_ms": 89,
+        "requests": 31188,
+        "failures": 0
+      },
+      {
+        "worker_id": "MacBook-Pro-de-Hugo-47-8081",
+        "host": "192.168.137.47",
+        "url": "http://192.168.137.47:8081",
+        "state": "READY",
+        "reason": "OK",
+        "index_version": 37,
+        "state_since": 1797068176329,
+        "last_check_at": 1797068904643,
+        "last_check_ms": 112,
+        "requests": 24291,
+        "failures": 0
+      },
+      {
+        "worker_id": "fedora-40-8081",
+        "host": "192.168.137.40",
+        "url": "http://192.168.137.40:8081",
+        "state": "READY",
+        "reason": "OK",
+        "index_version": 37,
+        "state_since": 1797068214667,
+        "last_check_at": 1797068904620,
+        "last_check_ms": 90,
+        "requests": 31188,
+        "failures": 0
+      },
+      {
+        "worker_id": "hugoamador-59-8081",
+        "host": "192.168.137.59",
+        "url": "http://192.168.137.59:8081",
+        "state": "READY",
+        "reason": "OK",
+        "index_version": 37,
+        "state_since": 1797068703064,
+        "last_check_at": 1797068904737,
+        "last_check_ms": 206,
+        "requests": 31188,
+        "failures": 0
+      }
+    ]
+  },
+  "gateway_status": {
+    "service": "gateway",
+    "replica_id": "gw-hugoamador",
+    "status": "running",
+    "pid": 35960,
+    "port": 8080,
+    "http_threads": 32,
+    "uptime_s": 1306,
+    "heap_used_MB": 31,
+    "process_cpu_load": 0.005,
+    "design": "A",
+    "cluster_name": "stage3-a",
+    "ready_backends": 4,
+    "requests_served": 124752,
+    "requests_failed": 0,
+    "retries": 0,
+    "registry_reachable": true
+  }
+}

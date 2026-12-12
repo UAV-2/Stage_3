@@ -1,0 +1,2 @@
+run_id,concurrency,duration_s,requests,ok,errors,timeouts,retried,throughput_qps,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,backends
+A-n4-crash2-r1,8,120,66909,66906,3,0,10,557.550,14.227,9.555,38.567,70.484,1469.217,"{Air-de-Amai-2-133-8081=25282, MacBook-Pro-de-Hugo-47-8081=8783, fedora-40-8081=25283, hugoamador-59-8081=7558}"

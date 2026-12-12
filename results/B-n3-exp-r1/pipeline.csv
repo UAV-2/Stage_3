@@ -1,0 +1,2 @@
+run_id,design,members,books_requested,ingested,ingest_failed,indexed,ingest_s,ingest_docs_s,searchable_s,searchable_docs_s,cluster_ingest_window_s,cluster_index_window_s,postings,postings_s,bytes_downloaded,tasks_retried,ingest_by_worker,index_by_worker
+B-n3-exp-r1,B,3,100,98,2,98,34.009,2.882,35.683,2.746,39.500,41.505,600653,14471.823,61389801,0,"{Air-de-Amai-2-133-8081@192.168.137.133=32, fedora-40-8081@192.168.137.40=34, hugoamador-1-8081@192.168.137.1=32}","{Air-de-Amai-2-133-8081@192.168.137.133=18, fedora-40-8081@192.168.137.40=34, hugoamador-1-8081@192.168.137.1=46}"

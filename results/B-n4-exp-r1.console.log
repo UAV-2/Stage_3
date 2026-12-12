@@ -1,0 +1,22 @@
+== B-n4-exp-r1: diseño B, libros 1-100, concurrencias 1,4,16,32
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n4-exp-r1\cluster_before.json
+[B-n4-exp-r1] 100 libros en el diseño B con 4 miembros
+  ingesta: 98 libros (2 fallidos) en 37.2 s = 2.63 libros/s
+  buscables: 98 libros en 39.7 s = 2.47 libros/s; 600653 postings (2782 postings/s)
+  por worker: ingesta {Air-de-Amai-2-133-8081@192.168.137.133=21, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=24, fedora-40-8081@192.168.137.40=27, hugoamador-59-8081@192.168.137.59=26}, indexación {Air-de-Amai-2-133-8081@192.168.137.133=12, MacBook-Pro-de-Hugo-47-8081@192.168.137.47=12, fedora-40-8081@192.168.137.40=25, hugoamador-59-8081@192.168.137.59=49}, tareas repetidas 0
+Verificación B-n4-exp-r1: 70 comprobaciones de consultas (0 distintas), 98 libros (0 faltan, 0 con sha256 distinto), 98 publicados (0 sin publicar), 0 tareas repetidas -> OK
+[B-n4-exp-r1] concurrencia 1: 3 s de calentamiento + 10 s de medida
+  c=1  35 consultas/s  media 28.92 ms  p95 61.26 ms  máx 118.0 ms  errores 0  instancias {Air-de-Amai-2-133-8081=86, MacBook-Pro-de-Hugo-47-8081=87, fedora-40-8081=87, hugoamador-59-8081=86}
+[B-n4-exp-r1] concurrencia 4: 3 s de calentamiento + 10 s de medida
+  c=4  82 consultas/s  media 49.10 ms  p95 82.81 ms  máx 118.7 ms  errores 0  instancias {Air-de-Amai-2-133-8081=204, MacBook-Pro-de-Hugo-47-8081=203, fedora-40-8081=204, hugoamador-59-8081=204}
+[B-n4-exp-r1] concurrencia 16: 3 s de calentamiento + 10 s de medida
+  c=16  199 consultas/s  media 80.79 ms  p95 130.06 ms  máx 189.2 ms  errores 0  instancias {Air-de-Amai-2-133-8081=497, MacBook-Pro-de-Hugo-47-8081=497, fedora-40-8081=497, hugoamador-59-8081=496}
+[B-n4-exp-r1] concurrencia 32: 3 s de calentamiento + 10 s de medida
+  c=32  257 consultas/s  media 125.13 ms  p95 286.39 ms  máx 654.1 ms  errores 0  instancias {Air-de-Amai-2-133-8081=642, MacBook-Pro-de-Hugo-47-8081=642, fedora-40-8081=643, hugoamador-59-8081=643}
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n4-exp-r1
+  sonda 1: indexada 2899 ms tras subirla; visible en 4/4 instancias, la última a 33 ms
+  sonda 2: indexada 2414 ms tras subirla; visible en 4/4 instancias, la última a 66 ms
+  sonda 3: indexada 2487 ms tras subirla; visible en 4/4 instancias, la última a 18 ms
+Resultados en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n4-exp-r1\freshness.csv
+Foto del clúster en C:\Users\hugoa\Downloads\entrega_stage3\stage_3\results\B-n4-exp-r1\cluster_after.json
+== Resultados en results/B-n4-exp-r1

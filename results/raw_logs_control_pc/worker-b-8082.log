@@ -1,0 +1,84 @@
+===== Fri Dec 11 13:41:51 GMTST 2026 start-worker hugoamador-8082 =====
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8082 (diseño B) en http://192.168.1.47:8082: uniéndose al clúster stage3-b con [192.168.1.47]
+Dec 11, 2026 1:41:51 PM com.hazelcast.instance.impl.HazelcastInstanceFactory
+WARNING: Hazelcast is starting in a Java modular environment (Java 9 and newer) but without proper access to required Java packages. Use additional Java arguments to provide Hazelcast access to Java internal API. The internal API access is used to get the best performance results. Arguments to be used:
+ --add-modules java.se --add-exports java.base/jdk.internal.ref=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.management/sun.management=ALL-UNNAMED --add-opens jdk.management/com.sun.management.internal=ALL-UNNAMED
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Interfaces is enabled, trying to pick one address matching to one of: [192.168.1.47, 192.168.1.47]
+[main] INFO com.hazelcast.instance.AddressPicker - [LOCAL] [stage3-b] [5.5.0] Using public address: [192.168.1.47]:5702
+[main] INFO com.hazelcast.system.logo - [192.168.1.47]:5702 [stage3-b] [5.5.0] 
+    o    o     o     o---o   o--o o      o---o     o     o----o o--o--o
+    |    |    / \       /         |     /         / \    |         |
+    o----o       o     o   o----o |    o             o   o----o    |
+    |    |  *     \   /           |     \       *     \       |    |
+    o    o *       o o---o   o--o o----o o---o *       o o----o    o
+
+[main] INFO com.hazelcast.system - [192.168.1.47]:5702 [stage3-b] [5.5.0] Copyright (c) 2008-2024, Hazelcast, Inc. All Rights Reserved.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5702 [stage3-b] [5.5.0] Hazelcast Platform 5.5.0 (20240725) starting at [192.168.1.47]:5702
+[main] INFO com.hazelcast.system - [192.168.1.47]:5702 [stage3-b] [5.5.0] Cluster name: stage3-b
+[main] INFO com.hazelcast.system - [192.168.1.47]:5702 [stage3-b] [5.5.0] Integrity Checker is disabled. Fail-fast on corrupted executables will not be performed. For more information, see the documentation for Integrity Checker.
+[main] INFO com.hazelcast.system - [192.168.1.47]:5702 [stage3-b] [5.5.0] The Jet engine is disabled.
+To enable the Jet engine on the members, do one of the following:
+  - Change member config using Java API: config.getJetConfig().setEnabled(true)
+  - Change XML/YAML configuration property: Set hazelcast.jet.enabled to true
+  - Add system property: -Dhz.jet.enabled=true (for Hazelcast embedded, works only when loading config via Config.load)
+  - Add environment variable: HZ_JET_ENABLED=true (recommended when running container image. For Hazelcast embedded, works only when loading config via Config.load)
+[main] INFO com.hazelcast.system.security - [192.168.1.47]:5702 [stage3-b] [5.5.0] Enable DEBUG/FINE log level for log category com.hazelcast.system.security  or use -Dhazelcast.security.recommendations system property to see security recommendations and the status of current config.
+[main] INFO com.hazelcast.instance.impl.Node - [192.168.1.47]:5702 [stage3-b] [5.5.0] Using TCP/IP discovery
+[main] INFO com.hazelcast.internal.diagnostics.Diagnostics - [192.168.1.47]:5702 [stage3-b] [5.5.0] Diagnostics disabled. To enable add -Dhazelcast.diagnostics.enabled=true to the JVM arguments.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5702 [stage3-b] [5.5.0] [192.168.1.47]:5702 is STARTING
+[hz.hugoamador-8082.IO.thread-in-0] INFO com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5702 [stage3-b] [5.5.0] Initialized new cluster connection between /192.168.1.47:50633 and /192.168.1.47:5701
+[hz.hugoamador-8082.generic-operation.thread-5] INFO com.hazelcast.internal.cluster.ClusterService - [192.168.1.47]:5702 [stage3-b] [5.5.0] 
+
+Members {size:2, ver:2} [
+	Member [192.168.1.47]:5701 - 8624eae8-068d-4f43-a004-8ecd688bdd10
+	Member [192.168.1.47]:5702 - c7dd23aa-d4c4-4099-8f2e-e0ff90f03063 this
+]
+
+[hz.hugoamador-8082.generic-operation.thread-12] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.1.47]:5702 [stage3-b] [5.5.0] The address ([192.168.1.47]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-8082.generic-operation.thread-13] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.1.47]:5702 [stage3-b] [5.5.0] The address ([192.168.1.47]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-8082.generic-operation.thread-1] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.1.47]:5702 [stage3-b] [5.5.0] The address ([192.168.1.47]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[hz.hugoamador-8082.generic-operation.thread-4] INFO com.hazelcast.internal.cluster.impl.ClusterJoinManager - [192.168.1.47]:5702 [stage3-b] [5.5.0] The address ([192.168.1.47]:5701) will be added as a temporary member address to the TCP-IP joiner configuration.
+[main] INFO com.hazelcast.core.LifecycleService - [192.168.1.47]:5702 [stage3-b] [5.5.0] [192.168.1.47]:5702 is STARTED
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 21.0.7+8-LTS-245
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@329548d0{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@3b5c665c{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@57f847af{STARTING}[11.0.24,sto=0] @949ms
+[main] INFO io.javalin.Javalin - Javalin started in 66ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:8082/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.4.0 (released December 17, 2024. Your Javalin version is 723 days old. Consider checking for a newer version.).
+[main] INFO es.ulpgc.bigdata.searchengine.common.http.ServiceServer - worker (hugoamador-8082) escuchando en el puerto 8082 con 32 hilos HTTP
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol ingest activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleRunner - Rol index activado
+[main] INFO es.ulpgc.bigdata.searchengine.worker.roles.RoleManager - Roles de hugoamador-8082: [ingest, index, search]
+[main] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Worker hugoamador-8082 listo; roles [ingest, index, search]
+[hz.hugoamador-8082.HealthMonitor] INFO com.hazelcast.internal.diagnostics.HealthMonitor - [192.168.1.47]:5702 [stage3-b] [5.5.0] The HealthMonitor has detected a high load on the system. For more detailed information,
+enable Diagnostics by adding the property -Dhazelcast.diagnostics.enabled=true
+[hz.hugoamador-8082.HealthMonitor] INFO com.hazelcast.internal.diagnostics.HealthMonitor - [192.168.1.47]:5702 [stage3-b] [5.5.0] processors=28, physical.memory.total=31.7G, physical.memory.free=16.8G, swap.space.total=0, swap.space.free=0, heap.memory.used=30.2M, heap.memory.free=17.8M, heap.memory.total=37.0M, heap.memory.max=1024.0M, heap.memory.used/total=81.59%, heap.memory.used/max=2.95%, minor.gc.count=1, minor.gc.time=2ms, major.gc.count=0, major.gc.time=0ms, load.process=0.00%, load.system=100.00%, load.systemAverage=n/a thread.count=115, thread.peakCount=115, cluster.timeDiff=0, event.q.size=0, executor.q.async.size=0, executor.q.client.size=0, executor.q.client.query.size=0, executor.q.client.blocking.size=0, executor.q.query.size=0, executor.q.scheduled.size=0, executor.q.io.size=0, executor.q.system.size=0, executor.q.operations.size=0, executor.q.priorityOperation.size=0, operations.completed.count=1453, executor.q.mapLoad.size=0, executor.q.mapLoadAllKeys.size=0, executor.q.cluster.size=0, executor.q.response.size=0, operations.running.count=0, operations.pending.invocations.percentage=0.00%, operations.pending.invocations.count=0, proxy.count=10, clientEndpoint.count=0, connection.active.count=0, client.connection.count=0, connection.count=0
+[hz.hugoamador-8082.priority-generic-operation.thread-0] INFO com.hazelcast.client.impl.protocol.task.AuthenticationMessageTask - [192.168.1.47]:5702 [stage3-b] [5.5.0] Received auth from Connection[id=2, /192.168.1.47:5702->/192.168.1.47:50642, qualifier=null, endpoint=[192.168.1.47]:50642, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=true, connectionType=JVM, planeIndex=-1], successfully authenticated, clientUuid: 6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, client name: gw-hugoamador, client version: 5.5.0
+[hz.hugoamador-8082.event-4] INFO es.ulpgc.bigdata.searchengine.worker.WorkerApp - Reset del experimento: se vacían los datos locales de hugoamador-8082
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 1: 14 libros nuevos, 0 ya estaban
+[index-publisher] INFO es.ulpgc.bigdata.searchengine.worker.index.IndexRunner - Publicada la versión 3: 1 libros nuevos, 0 ya estaban
+[hz.hugoamador-8082.IO.thread-in-2] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5702 [stage3-b] [5.5.0] Connection[id=2, /192.168.1.47:5702->/192.168.1.47:50642, qualifier=null, endpoint=[192.168.1.47]:50642, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=false, connectionType=JVM, planeIndex=-1] closed. Reason: Exception in Connection[id=2, /192.168.1.47:5702->/192.168.1.47:50642, qualifier=null, endpoint=[192.168.1.47]:50642, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=true, connectionType=JVM, planeIndex=-1], thread=hz.hugoamador-8082.IO.thread-in-2
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-8082.event-4] INFO com.hazelcast.client.impl.ClientEndpointManager - [192.168.1.47]:5702 [stage3-b] [5.5.0] Destroying ClientEndpoint{connection=Connection[id=2, /192.168.1.47:5702->/192.168.1.47:50642, qualifier=null, endpoint=[192.168.1.47]:50642, remoteUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, alive=false, connectionType=JVM, planeIndex=-1], clientUuid=6addc066-0d2e-4eb0-80ef-a79c5b95b4c7, clientName=gw-hugoamador, authenticated=true, clientVersion=5.5.0, creationTime=1796996516244, latest clientAttributes=lastStatisticsCollectionTime=1796996535311,enterprise=false,clientType=JVM,clientVersion=5.5.0,clusterConnectionTimestamp=1796996516242,clientAddress=192.168.1.47,clientName=gw-hugoamador,credentials.principal=null,os.committedVirtualMemorySize=0,os.freePhysicalMemorySize=17275965440,os.freeSwapSpaceSize=0,os.maxFileDescriptorCount=0,os.openFileDescriptorCount=0,os.processCpuTime=0,os.systemLoadAverage=-1.0,os.totalPhysicalMemorySize=34028589056,os.totalSwapSpaceSize=0,runtime.availableProcessors=28,runtime.freeMemory=20936048,runtime.maxMemory=536870912,runtime.totalMemory=40894464,runtime.uptime=20495,runtime.usedMemory=19958416, labels=[]}
+[hz.hugoamador-8082.IO.thread-in-0] WARN com.hazelcast.internal.server.tcp.TcpServerConnection - [192.168.1.47]:5702 [stage3-b] [5.5.0] Connection[id=1, /192.168.1.47:50633->/192.168.1.47:5701, qualifier=null, endpoint=[192.168.1.47]:5701, remoteUuid=8624eae8-068d-4f43-a004-8ecd688bdd10, alive=false, connectionType=MEMBER, planeIndex=0] closed. Reason: Exception in Connection[id=1, /192.168.1.47:50633->/192.168.1.47:5701, qualifier=null, endpoint=[192.168.1.47]:5701, remoteUuid=8624eae8-068d-4f43-a004-8ecd688bdd10, alive=true, connectionType=MEMBER, planeIndex=0], thread=hz.hugoamador-8082.IO.thread-in-0
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at com.hazelcast.internal.networking.nio.NioInboundPipeline.process(NioInboundPipeline.java:115)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKey(NioThread.java:383)
+	at com.hazelcast.internal.networking.nio.NioThread.processSelectionKeys(NioThread.java:368)
+	at com.hazelcast.internal.networking.nio.NioThread.selectLoop(NioThread.java:294)
+	at com.hazelcast.internal.networking.nio.NioThread.executeRun(NioThread.java:249)
+	at com.hazelcast.internal.util.executor.HazelcastManagedThread.run(HazelcastManagedThread.java:111)
+[hz.hugoamador-8082.cached.thread-9] INFO com.hazelcast.internal.server.tcp.TcpServerConnector - [192.168.1.47]:5702 [stage3-b] [5.5.0] Connecting to /192.168.1.47:5701, timeout: 10000, bind-any: true

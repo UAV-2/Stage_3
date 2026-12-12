@@ -1,0 +1,2 @@
+run_id,design,members,books_requested,ingested,ingest_failed,indexed,ingest_s,ingest_docs_s,searchable_s,searchable_docs_s,cluster_ingest_window_s,cluster_index_window_s,postings,postings_s,bytes_downloaded,tasks_retried,ingest_by_worker,index_by_worker
+A-n2-exp-r1,A,2,100,98,2,98,50.260,1.950,51.102,1.918,50.203,50.696,600653,11848.134,61389801,0,"{Air-de-Amai-2-133-8081@192.168.137.133=49, fedora-40-8081@192.168.137.40=49}","{Air-de-Amai-2-133-8081@192.168.137.133=40, fedora-40-8081@192.168.137.40=58}"

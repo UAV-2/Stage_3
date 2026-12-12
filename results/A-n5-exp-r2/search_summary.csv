@@ -1,0 +1,5 @@
+run_id,concurrency,duration_s,requests,ok,errors,timeouts,retried,throughput_qps,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,backends
+A-n5-exp-r2,1,10,2300,2300,0,0,0,230.000,4.340,3.189,12.382,23.622,90.309,"{Air-de-Amai-2-133-8081=460, MacBook-Pro-de-Hugo-47-8081=460, fedora-40-8081=460, hugoamador-1-8081=460, hugoamador-59-8081=460}"
+A-n5-exp-r2,4,10,6659,6659,0,0,0,665.900,6.003,5.088,15.237,27.974,68.969,"{Air-de-Amai-2-133-8081=1331, MacBook-Pro-de-Hugo-47-8081=1332, fedora-40-8081=1332, hugoamador-1-8081=1332, hugoamador-59-8081=1332}"
+A-n5-exp-r2,16,10,12239,12239,0,0,0,1223.900,13.132,10.935,34.702,72.643,377.020,"{Air-de-Amai-2-133-8081=2448, MacBook-Pro-de-Hugo-47-8081=2447, fedora-40-8081=2448, hugoamador-1-8081=2448, hugoamador-59-8081=2448}"
+A-n5-exp-r2,32,10,19585,19585,0,0,0,1958.500,16.343,13.312,45.350,73.882,143.292,"{Air-de-Amai-2-133-8081=3917, MacBook-Pro-de-Hugo-47-8081=3917, fedora-40-8081=3917, hugoamador-1-8081=3917, hugoamador-59-8081=3917}"

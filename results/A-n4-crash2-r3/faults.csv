@@ -1,0 +1,6 @@
+epoch_ms,run_id,event
+1797070263772,A-n4-crash2-r3,start load=8 clients 120s, ingest 61-100
+1797070293910,A-n4-crash2-r3,fault: crash 192.168.137.59,192.168.137.47
+1797070339110,A-n4-crash2-r3,restore: echo "N3 y N4 vuelven solos (bucles en N3 y N4)"
+1797070384844,A-n4-crash2-r3,load finished
+1797070384893,A-n4-crash2-r3,ingestion finished
