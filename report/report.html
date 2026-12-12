@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stage 3 report: Distributed Search Cluster</title>
+<!-- Stage 3 report (Big Data, ULPGC). Rebuild the PDF with: bash build_pdf.sh. Figures and tables: python ../scripts/aggregate_results.py -->
+<style>
+  @page { size: A4; margin: 22mm 21mm 20mm 21mm;
+          @bottom-center { content: counter(page); font: 9pt "Palatino Linotype", "Book Antiqua", Georgia, serif; color: #444; } }
+  @page cover { @bottom-center { content: none; } }
+  :root { --rule: #222; --soft: #f5f5f2; --blue: #2a78d6; --orange: #eb6834; --grey: #6f6e69; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif; font-size: 10.4pt;
+         line-height: 1.42; color: #111; margin: 0; text-align: justify; hyphens: auto; counter-reset: h1 fig tab; background: #fff; }
+  .cover { page: cover; height: 250mm; display: flex; flex-direction: column; align-items: center; text-align: center;
+           break-after: page; }
+  .cover .inst { margin-top: 38mm; font-size: 11pt; line-height: 1.35; }
+  .cover h1.title { font-size: 25pt; margin: 30mm 0 2mm; counter-increment: none; }
+  .cover h1.title::before { content: none; }
+  .cover .sub { font-size: 15pt; }
+  .cover .group { margin-top: 26mm; font-size: 11pt; }
+  .cover table { margin: 6mm auto 0; font-size: 10.5pt; width: auto; }
+  .cover .repo { margin-top: auto; font-size: 10.5pt; }
+  h1, h2, h3 { font-weight: bold; text-align: left; break-after: avoid; hyphens: none; }
+  h1 { font-size: 15pt; margin: 7mm 0 2.5mm; counter-increment: h1; counter-reset: h2; }
+  h1::before { content: counter(h1) "\2003"; }
+  h1.nonum { counter-increment: none; }
+  h1.nonum::before { content: none; }
+  h2 { font-size: 12pt; margin: 5mm 0 2mm; counter-increment: h2; counter-reset: h3; }
+  h2::before { content: counter(h1) "." counter(h2) "\2003"; }
+  h3 { font-size: 10.6pt; margin: 3.5mm 0 1mm; }
+  p { margin: 0 0 2.2mm; }
+  ul, ol { margin: 0 0 2.4mm; padding-left: 6mm; }
+  li { margin-bottom: 0.7mm; }
+  code, .mono { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 8.6pt; }
+  pre { font-family: Consolas, monospace; font-size: 8.2pt; line-height: 1.3; background: var(--soft); border: 0.6pt solid #ccc;
+        padding: 2mm 3mm; margin: 1mm 0 3mm; white-space: pre-wrap; text-align: left; break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.7pt; line-height: 1.3; margin: 1mm 0 1.5mm; text-align: left; hyphens: none; }
+  thead tr:first-child th { border-top: 1.2pt solid var(--rule); }
+  thead th { border-bottom: 0.7pt solid var(--rule); font-weight: bold; padding: 1.1mm 1.6mm; vertical-align: bottom; }
+  tbody td { padding: 0.8mm 1.6mm; vertical-align: top; }
+  tbody tr:last-child td { border-bottom: 1.2pt solid var(--rule); }
+  td.n, th.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tbl { break-inside: avoid; margin: 3mm 0 3.5mm; }
+  .tbl .cap, figure figcaption { font-size: 9pt; line-height: 1.3; text-align: left; }
+  .tbl .cap { margin-bottom: 1mm; counter-increment: tab; }
+  .tbl .cap::before { content: "Table " counter(tab) ". "; font-weight: bold; }
+  figure { margin: 3.5mm 0 4mm; break-inside: avoid; text-align: center; }
+  figure img, figure svg { max-width: 100%; }
+  figure figcaption { margin-top: 1.5mm; counter-increment: fig; }
+  figure figcaption::before { content: "Figure " counter(fig) ". "; font-weight: bold; }
+  .toc { break-after: page; }
+  .toc ol { list-style: none; padding-left: 0; }
+  .toc > ol > li { font-weight: bold; margin-top: 2mm; }
+  .toc ol ol { padding-left: 7mm; font-weight: normal; }
+  .toc ol ol li { margin: 0.4mm 0; }
+  .note { background: var(--soft); border-left: 2.2pt solid var(--grey); padding: 2mm 3mm; margin: 2mm 0 3mm; font-size: 9.6pt; break-inside: avoid; }
+  .keep { break-inside: avoid; }
+  .pb { break-before: page; }
+</style>
+</head>
+<body>
+
+<!-- ================================================================== cover -->
+<section class="cover">
+  <div class="inst">Big Data<br>Grado en Ciencia e Ingeniería de Datos<br>Universidad de Las Palmas de Gran Canaria<br>Academic year 2026/2027</div>
+  <h1 class="title">Search Engine Project</h1>
+  <div class="sub">Stage 3: Distributed Search Cluster</div>
+  <div class="group">Group: <b>UAV-2</b></div>
+  <table>
+    <thead><tr><th>Full name</th><th>Student ID</th></tr></thead>
+    <tbody>
+      <tr><td>Hugo Amador Hidalgo</td><td>54173521B</td></tr>
+      <tr><td>Jesús Varela Vasquez</td><td>Y9772562Z</td></tr>
+      <tr><td>Amai Suárez Navarro</td><td>45780500N</td></tr>
+    </tbody>
+  </table>
+  <div class="repo">Repository: <span class="mono" style="font-size:10pt">https://github.com/UAV-2/stage_3</span><br>
+  Video: <span class="mono" style="font-size:10pt">[Stage 3] Search Engine Project – UAV-2 (ULPGC)</span> (link in the repository README)</div>
+</section>
+
+<!-- ================================================================== contents -->
+<section class="toc">
+  <h1 class="nonum">Contents</h1>
+  <ol>
+    <li>1&ensp;Introduction and objectives</li>
+    <li>2&ensp;Cluster architecture
+      <ol><li>2.1&ensp;Components and deployment</li><li>2.2&ensp;Shared state and coordination</li>
+          <li>2.3&ensp;Discovery, readiness and routing</li></ol></li>
+    <li>3&ensp;The two designs
+      <ol><li>3.1&ensp;Design A: complete local index copies</li><li>3.2&ensp;Design B: distributed in-memory index</li>
+          <li>3.3&ensp;Failure behaviour expected from each design</li></ol></li>
+    <li>4&ensp;Experimental setup
+      <ol><li>4.1&ensp;Machines and network</li><li>4.2&ensp;Configurations</li><li>4.3&ensp;Workload and measurements</li>
+          <li>4.4&ensp;Deviations from the planned protocol</li></ol></li>
+    <li>5&ensp;Benchmark results
+      <ol><li>5.1&ensp;Integrity of every run</li><li>5.2&ensp;Search throughput and latency</li>
+          <li>5.3&ensp;Ingestion, indexing and freshness</li><li>5.4&ensp;Resource usage</li>
+          <li>5.5&ensp;Node-by-task matrix</li></ol></li>
+    <li>6&ensp;Fault-tolerance (chaos) tests
+      <ol><li>6.1&ensp;Procedure</li><li>6.2&ensp;Availability</li><li>6.3&ensp;Recovery and integrity</li>
+          <li>6.4&ensp;Other events observed</li></ol></li>
+    <li>7&ensp;Discussion and recommendation</li>
+    <li>8&ensp;Limitations</li>
+    <li>9&ensp;Conclusions</li>
+    <li>Appendix A&ensp;Reproducing the experiments</li>
+  </ol>
+</section>
+
+<!-- ================================================================== 1 -->
+<h1>Introduction and objectives</h1>
+<p>Stages 1 and 2 built a search engine over Project Gutenberg books, first as a single program and then as
+cooperating services on one machine. Stage 3 distributes it over several <b>physical computers</b>. The question this
+stage answers is a design question: <i>for our search engine, with real Gutenberg books and concurrent queries, should
+each search node keep a complete local copy of the index (Design&nbsp;A), or should the index live once in a distributed
+in-memory store shared by all nodes (Design&nbsp;B)?</i></p>
+<p>The objectives achieved are:</p>
+<ol>
+  <li><b>A real cluster.</b> Up to five physical machines (one desktop and four laptops with three operating systems) run
+      the system at the same time. At least two instances of crawling (ingestion), indexing and search always run on
+      different machines.</li>
+  <li><b>Interchangeable workers.</b> A single worker program can ingest, index and search. Work is distributed through a
+      shared task queue with leases, without a central orchestrator, and every task and request records which node
+      served it.</li>
+  <li><b>Automatic discovery and readiness-based routing.</b> Workers register themselves with a heartbeat; a gateway
+      discovers them, checks their readiness every second and only routes queries to ready instances. Every join,
+      leave, removal and recovery is traced.</li>
+  <li><b>Two designs that differ in where the index lives</b>, deployed separately with the same code, corpus, queries,
+      threads and machines.</li>
+  <li><b>A comparative benchmark</b>: a baseline and three scaling configurations, both designs, three repetitions each
+      (24 benchmark runs), measuring ingestion, indexing, freshness, search throughput and latency, and resources.</li>
+  <li><b>Chaos tests</b> under load: one node crashed (both designs, three repetitions each) and two nodes crashed at the
+      same time (Design&nbsp;A, three repetitions), checking availability and data integrity separately.</li>
+</ol>
+
+<!-- ================================================================== 2 -->
+<h1>Cluster architecture</h1>
+<h2>Components and deployment</h2>
+<p>The project is a Maven multi-module build (<code>common</code>, <code>worker</code>, <code>gateway</code>,
+<code>tools</code>) in Java&nbsp;17+, with Javalin for HTTP, Gson for JSON and <b>Hazelcast 5.5</b> for the shared
+state. Figure&nbsp;1 shows the deployment used in the experiments.</p>
+<ul>
+  <li><b>Worker</b> (<code>worker.jar</code>, one per machine). It contains the ingestion, indexing and search roles,
+      which can be switched at run time, and an <b>embedded Hazelcast member</b>, so each worker also stores a share of
+      the cluster state. Members join each other by TCP-IP with an explicit member list; the cluster name
+      (<code>stage3-a</code> or <code>stage3-b</code>) keeps the two designs apart.</li>
+  <li><b>Gateway</b> (<code>gateway.jar</code>). The single public entry point (<code>/api/search</code>,
+      <code>/api/books/{id}</code>). It joins Hazelcast as a <i>client</i>: it stores no data and performs no tasks.</li>
+  <li><b>Tools</b> (<code>tools.jar</code> and shell scripts): load generator, ingestion pipeline driver, freshness
+      probes, integrity verification, cluster snapshots, and a Python resource monitor that runs on every machine.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 640 250" width="600" xmlns="http://www.w3.org/2000/svg" font-family="Palatino Linotype, Georgia, serif" font-size="11">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+  <rect x="10" y="20" width="120" height="44" rx="5" fill="#f5f5f2" stroke="#444"/>
+  <text x="70" y="38" text-anchor="middle" font-weight="bold">Clients</text>
+  <text x="70" y="54" text-anchor="middle" font-size="9.5">load generator (on C)</text>
+  <rect x="190" y="14" width="150" height="56" rx="5" fill="#fff" stroke="#444"/>
+  <text x="265" y="34" text-anchor="middle" font-weight="bold">Gateway :8080 (C)</text>
+  <text x="265" y="49" text-anchor="middle" font-size="9.5">discovery · readiness 1 s</text>
+  <text x="265" y="62" text-anchor="middle" font-size="9.5">round robin · 1 retry</text>
+  <line x1="130" y1="42" x2="188" y2="42" stroke="#444" marker-end="url(#ar)"/>
+  <g font-size="9.5">
+    <rect x="20" y="120" width="110" height="52" rx="5" fill="#fff" stroke="#257de0" stroke-width="1.4"/>
+    <text x="75" y="138" text-anchor="middle" font-weight="bold" font-size="10.5">Worker C</text><text x="75" y="152" text-anchor="middle">Windows desktop</text><text x="75" y="165" text-anchor="middle">n3, n5 only</text>
+    <rect x="145" y="120" width="110" height="52" rx="5" fill="#fff" stroke="#257de0" stroke-width="1.4"/>
+    <text x="200" y="138" text-anchor="middle" font-weight="bold" font-size="10.5">Worker N1</text><text x="200" y="152" text-anchor="middle">Fedora laptop</text><text x="200" y="165" text-anchor="middle">never crashed</text>
+    <rect x="270" y="120" width="110" height="52" rx="5" fill="#fff" stroke="#257de0" stroke-width="1.4"/>
+    <text x="325" y="138" text-anchor="middle" font-weight="bold" font-size="10.5">Worker N2</text><text x="325" y="152" text-anchor="middle">macOS laptop</text>
+    <rect x="395" y="120" width="110" height="52" rx="5" fill="#fff" stroke="#257de0" stroke-width="1.4"/>
+    <text x="450" y="138" text-anchor="middle" font-weight="bold" font-size="10.5">Worker N3</text><text x="450" y="152" text-anchor="middle">Windows laptop</text><text x="450" y="165" text-anchor="middle">crashed (2 nodes)</text>
+    <rect x="520" y="120" width="110" height="52" rx="5" fill="#fff" stroke="#257de0" stroke-width="1.4"/>
+    <text x="575" y="138" text-anchor="middle" font-weight="bold" font-size="10.5">Worker N4</text><text x="575" y="152" text-anchor="middle">macOS laptop</text><text x="575" y="165" text-anchor="middle">crashed (1 and 2)</text>
+  </g>
+  <line x1="265" y1="70" x2="75" y2="118" stroke="#444" marker-end="url(#ar)"/>
+  <line x1="265" y1="70" x2="200" y2="118" stroke="#444" marker-end="url(#ar)"/>
+  <line x1="265" y1="70" x2="325" y2="118" stroke="#444" marker-end="url(#ar)"/>
+  <line x1="265" y1="70" x2="450" y2="118" stroke="#444" marker-end="url(#ar)"/>
+  <line x1="265" y1="70" x2="575" y2="118" stroke="#444" marker-end="url(#ar)"/>
+  <text x="420" y="90" font-size="9.5" fill="#444">GET /search, only to READY workers</text>
+  <rect x="20" y="192" width="610" height="46" rx="5" fill="#f5f5f2" stroke="#444" stroke-dasharray="4 2"/>
+  <text x="325" y="210" text-anchor="middle" font-weight="bold">Hazelcast cluster, embedded in the workers (271 partitions, owner + backup on different members)</text>
+  <text x="325" y="227" text-anchor="middle" font-size="9.5">tasks · documents · manifest · workers registry · assignments · segments (A) | postings + metadata (B)</text>
+  <g stroke="#888" stroke-dasharray="2 2"><line x1="75" y1="172" x2="75" y2="192"/><line x1="200" y1="172" x2="200" y2="192"/><line x1="325" y1="172" x2="325" y2="192"/><line x1="450" y1="172" x2="450" y2="192"/><line x1="575" y1="172" x2="575" y2="192"/></g>
+  <line x1="340" y1="40" x2="610" y2="40" stroke="#888" stroke-dasharray="3 2"/><line x1="610" y1="40" x2="610" y2="190" stroke="#888" stroke-dasharray="3 2" marker-end="url(#ar)"/>
+  <text x="470" y="34" font-size="9.5" fill="#444">Hazelcast client: reads registry</text>
+</svg>
+<figcaption>Deployment used in the experiments. Every box is a separate physical machine on the same Wi-Fi network;
+the gateway and the load generator run on the control desktop C.</figcaption>
+</figure>
+
+<h2>Shared state and coordination</h2>
+<p>All coordination goes through Hazelcast data structures, partitioned by key hash into 271 partitions; each partition
+has an owner and a backup on <b>another</b> member, so the loss of one machine never loses data.</p>
+<div class="tbl"><div class="cap">Shared state (common to both designs unless stated).</div>
+<table><thead><tr><th>Structure</th><th>Content</th><th>Written by</th><th>Read by</th><th class="n">Backups</th></tr></thead>
+<tbody>
+<tr><td><code>tasks</code></td><td><code>ingest-N</code> / <code>index-N</code> tasks with state, owner, lease and history</td><td>all workers</td><td>all workers</td><td class="n">2</td></tr>
+<tr><td><code>documents</code></td><td>downloaded books (header, body, SHA-256)</td><td>ingest role</td><td>index role</td><td class="n">1 + disk</td></tr>
+<tr><td><code>manifest</code></td><td>published index version and the books it contains</td><td>index role (atomic)</td><td>search role</td><td class="n">2</td></tr>
+<tr><td><code>segments</code> (A)</td><td>immutable index segments, one compressed binary block each</td><td>index role</td><td>search role (copied to disk)</td><td class="n">1 + every search node</td></tr>
+<tr><td><code>postings</code>, <code>metadata</code> (B)</td><td>term → (book, tf) multimap; book metadata</td><td>index role</td><td>search role, remotely</td><td class="n">1</td></tr>
+<tr><td><code>workers</code></td><td>registry of live workers (URL, host, roles), TTL 10 s</td><td>each worker, every 2 s</td><td>gateway</td><td class="n">1</td></tr>
+</tbody></table></div>
+<p><b>Work distribution.</b> <code>POST /admin/ingest</code> creates one <code>PENDING</code> task per book. Each
+ingestion and indexing thread of every worker looks for pending tasks (or tasks whose lease expired) and claims one with an
+<code>EntryProcessor</code>, which Hazelcast executes atomically on the member that owns the key: two workers can never
+claim the same task. A claimed task carries a 30 s lease (<code>LEASE_MS</code>). If its worker dies, the lease expires
+and any other worker takes the task over; the history is kept in <code>claimedBy</code>. Ingesting a book creates its
+index task only after the book is stored in <code>documents</code>, so nothing is indexed before it exists. All operations
+are idempotent. This pull model balances the load by itself: a faster machine finishes sooner and claims more tasks
+(Section&nbsp;5.5).</p>
+
+<h2>Discovery, readiness and routing</h2>
+<ol>
+  <li>Each worker writes its entry in the <code>workers</code> map every 2 s with a 10 s time-to-live. A new or restarted
+      worker appears without any configuration change; a crashed one disappears after at most 10 s.</li>
+  <li>The gateway reads the registry every second and calls <code>GET /ready</code> on each search instance. Only
+      instances that answer 200 enter the <b>routing pool</b>.</li>
+  <li>Queries are distributed round robin. If the chosen instance fails (connection error, timeout or 5xx), it is
+      removed from the pool <b>immediately</b> and the query is retried once on another instance; searches are
+      read-only, so a retry is safe.</li>
+  <li>Every pool change (<code>DISCOVERED</code>, <code>READY</code>, <code>NOT_READY</code>, <code>REMOVED_AFTER_ERROR</code>,
+      <code>LEFT</code>) is logged with a timestamp, and every response carries <code>X-Request-Id</code>,
+      <code>X-Backend</code> and <code>X-Attempts</code>.</li>
+</ol>
+
+<!-- ================================================================== 3 -->
+<h1>The two designs</h1>
+<p>Both designs run exactly the same code, tokenizer, ranking, API, threads and gateway. The only switch is the
+<code>DESIGN</code> variable, which decides where the index lives and where a query is computed.</p>
+<div class="tbl"><div class="cap">The difference between the designs.</div>
+<table><thead><tr><th></th><th>Design A: complete local copies</th><th>Design B: distributed in-memory index</th></tr></thead>
+<tbody>
+<tr><td>Where the index lives</td><td>Every search node keeps all segments on its disk and in memory</td><td>Once, partitioned by term across the memory of all members (Hazelcast multimap), with one backup</td></tr>
+<tr><td>How an update arrives</td><td>The indexer stores a segment and publishes a new manifest version; each search node downloads the missing segments and switches version atomically</td><td>The indexer writes the postings into the cluster, then publishes the manifest version; queries ignore unpublished books</td></tr>
+<tr><td>Where a query is computed</td><td>Locally, with no network access</td><td>On the receiving node, reading the postings of each term from the member that owns its partition</td></tr>
+<tr><td>Readiness</td><td>Has a loaded version, talked to the cluster &lt; 30 s ago, and is not more than 10 s behind the published version</td><td>Its Hazelcast member is <code>ACTIVE</code> and it read the manifest &lt; 30 s ago</td></tr>
+<tr><td>Cost</td><td>One full copy per search node (disk, memory, network at publication)</td><td>Network round trips on every query; no per-node copy</td></tr>
+</tbody></table></div>
+
+<h2>Design A: complete local index copies</h2>
+<p>Indexing threads build an in-memory segment for a batch of books (<code>PUBLISH_BATCH</code>=25 or every
+<code>PUBLISH_INTERVAL_MS</code>=2 s) and store it as one compressed binary block in the <code>segments</code> map. The
+manifest update is a single atomic operation. Every search node is notified of the change, downloads only the segments it
+lacks and switches to the new version when it has all of them, so a node never serves a half-applied update. After a
+restart a node reloads its copy from local disk and only downloads what it missed.</p>
+
+<h2>Design B: distributed in-memory index</h2>
+<p>The indexer writes the postings of each book with <code>putAll</code> into a Hazelcast multimap keyed by term; each
+term lives in the partition given by its hash, owned by one member and backed up on another. A query needs one remote read
+per term (to the owner of its partition) plus one batched read of the metadata of the result page. There is no per-node
+copy, so adding a node adds memory to the index instead of another replica of it, but every query depends on the
+network.</p>
+
+<h2>Failure behaviour expected from each design</h2>
+<ul>
+  <li><b>One node crashes.</b> In both designs its backups are promoted and no data is lost; its tasks are taken over when
+      their leases expire. In A the remaining search nodes keep answering from their own copies. In B the partitions it
+      owned are served from their backups after Hazelcast repartitions.</li>
+  <li><b>Two nodes crash at once</b> (one backup). Partitions whose owner and backup were both on those nodes leave memory.
+      In A every surviving search node still holds the full index and returns missing segments to the cluster, and books
+      are re-uploaded from the disk of the node that downloaded them. In B the lost postings would have to be rebuilt, so
+      this case is only safe in A with one backup; we ran it as the limit test for A.</li>
+  <li><b>The gateway</b> is a single process in our deployment; a second gateway can be started on another machine.</li>
+</ul>
+
+<!-- ================================================================== 4 -->
+<h1>Experimental setup</h1>
+<h2>Machines and network</h2>
+<p>The experiments ran on five physical machines at one member's home on 12 December 2026. The control desktop shared
+its connection as a Windows mobile hotspot (subnet 192.168.137.0/24) and <b>all four laptops were connected over Wi-Fi</b>
+to it. The hardware is heterogeneous on purpose: it is what the group owns.</p>
+<div class="tbl"><div class="cap">Machines. All workers ran with a 2 GB heap (<code>WORKER_HEAP</code>).</div>
+<table><thead><tr><th>Node</th><th>Machine</th><th>CPU</th><th class="n">RAM</th><th>OS</th><th>Java</th></tr></thead>
+<tbody>
+<tr><td>C</td><td>HP OMEN 40L desktop</td><td>Intel i7-14700K, 20 cores / 28 threads</td><td class="n">32 GB</td><td>Windows 11</td><td>21.0.7</td></tr>
+<tr><td>N1</td><td>Samsung Galaxy Book3</td><td>Intel i5-1335U, 10 cores / 12 threads</td><td class="n">8 GB</td><td>Fedora 44</td><td>21.0.13</td></tr>
+<tr><td>N2</td><td>MacBook Air (2015)</td><td>Intel i5-5350U, 2 cores / 4 threads</td><td class="n">8 GB</td><td>macOS 12.7</td><td>21.0.6</td></tr>
+<tr><td>N3</td><td>ASUS TUF Gaming F15</td><td>Intel i7-12700H, 14 cores / 20 threads</td><td class="n">16 GB</td><td>Windows 11</td><td>21.0.13</td></tr>
+<tr><td>N4</td><td>MacBook Pro (2021)</td><td>Apple M1 Pro, 10 cores</td><td class="n">16 GB</td><td>macOS 26.7</td><td>25.0.5</td></tr>
+</tbody></table></div>
+<p>C also ran the gateway, the load generator, the benchmark scripts and a live dashboard used for the video. Each
+machine ran <code>scripts/monitor.py</code>, which records CPU, memory and network of the host and of each Stage&nbsp;3
+process every second.</p>
+
+<h2>Configurations</h2>
+<div class="tbl"><div class="cap">Configurations. Every configuration ran in both designs with three repetitions.</div>
+<table><thead><tr><th>Configuration</th><th>Workers (search + ingest + index on each)</th><th>Runs</th></tr></thead>
+<tbody>
+<tr><td>Baseline (n2)</td><td>N1, N2</td><td>A-n2-exp-r1..r3, B-n2-exp-r1..r3</td></tr>
+<tr><td>Scaling 1 (n3)</td><td>C, N1, N2</td><td>A-n3-exp-r1..r3, B-n3-exp-r1..r3</td></tr>
+<tr><td>Scaling 2 (n4)</td><td>N1, N2, N3, N4</td><td>A-n4-exp-r1..r3, B-n4-exp-r1..r3 and the chaos tests</td></tr>
+<tr><td>Scaling 3 (n5)</td><td>C, N1, N2, N3, N4</td><td>A-n5-exp-r1..r3, B-n5-exp-r1..r3</td></tr>
+</tbody></table></div>
+<p>Every worker had all three roles, so every configuration has at least two ingestion, two indexing and two search
+instances on different machines. At the start of every run the cluster was emptied, so each run starts from the same state.</p>
+
+<h2>Workload and measurements</h2>
+<ul>
+  <li><b>Corpus:</b> Project Gutenberg books 1–100, pre-downloaded to each machine (<code>SOURCE=local:cache</code>) with a
+      1 s delay per book to imitate the download rate. Books 40 and 52 do not exist, so <b>98 books</b> are indexed in every
+      run (about 600&nbsp;000 postings, 61 MB of text).</li>
+  <li><b>Pipeline:</b> <code>experiment.sh</code> creates the 100 ingestion tasks, waits until all books are searchable and
+      records the ingestion time and the time until searchable. Three <b>freshness probes</b> then upload a book with a
+      unique token and measure when the token becomes visible on <i>each</i> search instance.</li>
+  <li><b>Search load:</b> closed-loop clients through the gateway with the same 14 queries, at 1, 4, 16 and 32 concurrent
+      clients; 3 s warm-up and 10 s of measurement per level (30 s and 5 s in A-n4, see 4.4). We report throughput, mean,
+      p95, p99, maximum latency and errors.</li>
+  <li><b>Integrity:</b> after every run <code>verify</code> checks that all 98 books are in the cluster with the right
+      checksum, that all are published, that every task finished, and that 70 query checks return the same results through the
+      gateway and directly on every instance. Before comparing speeds we checked that both designs return identical results.</li>
+  <li><b>Resources:</b> each machine summarised its monitor samples for the time window of every run
+      (<code>scripts/resource_summary.py</code>, <code>results/resources/</code>).</li>
+</ul>
+
+<h2>Deviations from the planned protocol</h2>
+<p>We had less time with all five machines together than planned, so we shortened the protocol. We report every change:</p>
+<ul>
+  <li>The A-n4 runs used the planned 30 s windows. All later runs used <b>10 s windows</b> with 3 s warm-up. One
+      A-n4 repetition (r1) was repeated because its task creation hit a 30 s HTTP timeout on the Wi-Fi network. We raised
+      the timeout to 120 s and parallelised task creation; the failed attempt is kept as <code>A-n4-exp-r1-antiguo</code>.</li>
+  <li>The plan used N1–N3 for n3; we used C+N1+N2 so that the laptops could be released earlier.</li>
+  <li>The two-node chaos test was run only in Design A (Section&nbsp;3.3).</li>
+</ul>
+
+<!-- ================================================================== 5 -->
+<h1>Benchmark results</h1>
+<p>Raw results are in <code>results/&lt;run&gt;/</code>. The tables below are produced by
+<code>scripts/aggregate_results.py</code> into <code>results/summary/</code>.</p>
+
+<h2>Integrity of every run</h2>
+<p>All <b>24 benchmark runs and 9 chaos runs passed verification</b>: 98 of 98 books present with correct checksums, all
+published, no unexpected documents, all tasks finished (the only failed tasks are the two nonexistent books), and 0 query
+mismatches across the gateway and every instance. No benchmark run had a single failed search request.</p>
+
+<h2>Search throughput and latency</h2>
+<div class="tbl"><div class="cap">Search results by configuration, three repetitions. Throughput and latency at 32
+concurrent clients; single-client latency at 1 client. Median and range of the three repetitions for throughput, mean of
+the repetitions for latency.</div>
+<table><thead><tr><th>Design</th><th>Config</th><th class="n">q/s, median</th><th class="n">q/s, min–max</th><th class="n">mean ms</th><th class="n">p95 ms</th><th class="n">1-client mean ms</th><th class="n">errors</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>n2</td><td class="n">2506</td><td class="n">2376–2557</td><td class="n">12.9</td><td class="n">24.9</td><td class="n">3.1</td><td class="n">0</td></tr>
+<tr><td>A</td><td>n3</td><td class="n">3107</td><td class="n">3040–3284</td><td class="n">10.2</td><td class="n">26.4</td><td class="n">2.2</td><td class="n">0</td></tr>
+<tr><td>A</td><td>n4</td><td class="n">1682</td><td class="n">787–1752</td><td class="n">26.1</td><td class="n">71.2</td><td class="n">5.9</td><td class="n">0</td></tr>
+<tr><td>A</td><td>n5</td><td class="n">2221</td><td class="n">1958–2307</td><td class="n">14.9</td><td class="n">37.3</td><td class="n">4.6</td><td class="n">0</td></tr>
+<tr><td>B</td><td>n2</td><td class="n">508</td><td class="n">506–509</td><td class="n">63.2</td><td class="n">116.1</td><td class="n">14.0</td><td class="n">0</td></tr>
+<tr><td>B</td><td>n3</td><td class="n">453</td><td class="n">425–550</td><td class="n">68.2</td><td class="n">138.0</td><td class="n">13.7</td><td class="n">0</td></tr>
+<tr><td>B</td><td>n4</td><td class="n">272</td><td class="n">257–272</td><td class="n">120.5</td><td class="n">263.3</td><td class="n">29.4</td><td class="n">0</td></tr>
+<tr><td>B</td><td>n5</td><td class="n">262</td><td class="n">240–283</td><td class="n">123.9</td><td class="n">270.7</td><td class="n">30.6</td><td class="n">0</td></tr>
+</tbody></table></div>
+<figure><img src="figures/scaling_throughput.png" style="width:15.5cm">
+<figcaption>Throughput at 32 concurrent clients per configuration: median of three repetitions, whiskers from minimum to
+maximum. The low A-n4 whisker is repetition r2 (787 q/s), affected by a drop in the Wi-Fi network.</figcaption></figure>
+<p><b>Design A is 5 to 8 times faster than Design B in every configuration</b>, and its single-client latency is 2–6 ms
+against 14–31 ms. In A a query is computed locally, so its cost is one network round trip between the gateway and the
+worker. In B the receiving node also reads the postings of every query term from the member that owns its partition,
+and these reads cross the Wi-Fi network.</p>
+<p><b>Neither design scales its search throughput with the number of nodes in this network.</b> The cause is visible in
+the resource data (Section&nbsp;5.4): workers used on average only 6–26% of one core in A, so the CPU of the workers is not
+the bottleneck. The limits are the shared Wi-Fi medium and the single load generator and gateway on C. Two effects confirm
+it:</p>
+<ul>
+  <li>In A, the configurations that include the worker on C (n3, n5) are the fastest, because a fifth of the queries
+      (n5) or a third (n3) never leave the desktop. n4, with all four workers on Wi-Fi, is the slowest.</li>
+  <li>In B, throughput <b>falls</b> as nodes are added: 508 q/s with two nodes, 262 with five. With <i>n</i> members a
+      term is owned by another member with probability (<i>n</i>&minus;1)/<i>n</i>, so the share of remote reads grows from
+      1/2 to 4/5, and the latency per query doubles (63 ms to 124 ms).</li>
+</ul>
+<figure><img src="figures/concurrency.png" style="width:16cm">
+<figcaption>Throughput as a function of the number of concurrent clients (mean of three repetitions). Note the
+different y scales.</figcaption></figure>
+<p>Throughput still grows with concurrency in every configuration (Figure&nbsp;3), so none of them was saturated at 32
+clients. With more clients both designs would go faster, but the ranking between them would not change.</p>
+
+<h2>Ingestion, indexing and freshness</h2>
+<div class="tbl"><div class="cap">Ingestion and indexing of 98 books, and freshness (mean of three repetitions).</div>
+<table><thead><tr><th>Design</th><th>Config</th><th class="n">ingestion s</th><th class="n">until searchable s</th><th class="n">books/s</th><th class="n">upload → visible on all nodes, ms</th><th class="n">first-to-last node, ms</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>n2</td><td class="n">51.2</td><td class="n">52.6</td><td class="n">1.91</td><td class="n">2442</td><td class="n">7–9</td></tr>
+<tr><td>A</td><td>n3</td><td class="n">35.3</td><td class="n">37.3</td><td class="n">2.78</td><td class="n">2495</td><td class="n">7–12</td></tr>
+<tr><td>A</td><td>n4</td><td class="n">38.3</td><td class="n">41.0</td><td class="n">2.56</td><td class="n">2809</td><td class="n">29–877</td></tr>
+<tr><td>A</td><td>n5</td><td class="n">24.9</td><td class="n">28.0</td><td class="n">3.93</td><td class="n">2462</td><td class="n">34–48</td></tr>
+<tr><td>B</td><td>n2</td><td class="n">51.4</td><td class="n">53.1</td><td class="n">1.91</td><td class="n">2502</td><td class="n">17–21</td></tr>
+<tr><td>B</td><td>n3</td><td class="n">34.7</td><td class="n">35.9</td><td class="n">2.82</td><td class="n">2516</td><td class="n">12–17</td></tr>
+<tr><td>B</td><td>n4</td><td class="n">38.6</td><td class="n">41.3</td><td class="n">2.54</td><td class="n">2579</td><td class="n">45–91</td></tr>
+<tr><td>B</td><td>n5</td><td class="n">31.3</td><td class="n">35.2</td><td class="n">3.13</td><td class="n">2587</td><td class="n">35–70</td></tr>
+</tbody></table></div>
+<figure><img src="figures/scaling_ingest.png" style="width:15cm">
+<figcaption>Time until all 98 books are searchable, mean of three repetitions.</figcaption></figure>
+<p><b>Ingestion and indexing scale with the number of nodes in both designs</b>: from about 53 s with two workers to 28 s
+(A) and 35 s (B) with five. Ingestion is limited by the imitated download rate of each worker. More workers claim more
+tasks in parallel, so the time falls. n4 is not faster than n3, probably because the four laptops share the Wi-Fi network,
+while C in n3 has local access to the cluster. In n5 the indexing of B is slower than A's because the postings of each book are
+written to five members over the network instead of one segment.</p>
+<p><b>Freshness is the same in both designs</b>: an uploaded book becomes visible on every search instance about
+2.4–2.6 s after upload. This is dominated by the batching interval of the indexer (2 s), not by the design. The difference
+between the first and the last instance to see the update is tens of milliseconds. In A this is the time for every node to
+download the new segment; in B it is the manifest notification. The 877 ms outlier is the same Wi-Fi drop as A-n4-exp-r2.</p>
+
+<h2>Resource usage</h2>
+<figure><img src="figures/resources_cpu_n4.png" style="width:15cm">
+<figcaption>Mean CPU of the worker process on each laptop in configuration n4 (same machines in both designs), mean of
+three repetitions. 100% is one core.</figcaption></figure>
+<div class="tbl"><div class="cap">Resources per node in configuration n4 (mean of three repetitions). CPU in % of one core; network of the
+whole machine.</div>
+<table><thead><tr><th>Node</th><th class="n">A worker CPU mean / max</th><th class="n">B worker CPU mean / max</th><th class="n">A max RSS MB</th><th class="n">B max RSS MB</th><th class="n">A net recv KB/s</th><th class="n">B net recv KB/s</th></tr></thead>
+<tbody>
+<tr><td style="white-space:nowrap">N1 Galaxy Book3</td><td class="n">6.4 / 37</td><td class="n">7.5 / 32</td><td class="n">669</td><td class="n">1030</td><td class="n">325</td><td class="n">815</td></tr>
+<tr><td style="white-space:nowrap">N2 MacBook Air</td><td class="n">15.0 / 73</td><td class="n">16.8 / 53</td><td class="n">797</td><td class="n">721</td><td class="n">285</td><td class="n">770</td></tr>
+<tr><td style="white-space:nowrap">N3 ASUS TUF</td><td class="n">12.5 / 58</td><td class="n">19.5 / 87</td><td class="n">793</td><td class="n">696</td><td class="n">306</td><td class="n">1665</td></tr>
+<tr><td style="white-space:nowrap">N4 MacBook Pro</td><td class="n">12.5 / 37</td><td class="n">16.7 / 44</td><td class="n">693</td><td class="n">587</td><td class="n">277</td><td class="n">819</td></tr>
+</tbody></table></div>
+<ul>
+  <li><b>CPU.</b> Workers are lightly loaded in both designs: B uses slightly more CPU per node while serving 5–6 times fewer
+      queries, so B costs about 7–10 times more CPU <i>per query</i>. The 2015 MacBook Air (N2) is the busiest machine in every
+      configuration (up to 41% of one core in B-n2), as expected from its 2-core CPU.</li>
+  <li><b>Network.</b> In B every node receives 2.5–5.5 times more data than in A, even though it serves fewer queries. These
+      are the remote postings reads.</li>
+  <li><b>Memory.</b> The resident memory of a worker stays between 590 MB and 1.16 GB in both designs. With 98 books the
+      full index (about 600&nbsp;000 postings) is small compared with the JVM and Hazelcast overhead, so the extra copy of
+      Design A does not show yet. It would grow linearly with the corpus on every search node, while B would split it among
+      the members.</li>
+  <li><b>Gateway.</b> The gateway on C used 17–21% of one core in A and 3–5% in B, proportional to the queries it
+      forwarded.</li>
+</ul>
+
+<h2>Node-by-task matrix</h2>
+<p>Every task records the worker and host that did it, and every search response carries the instance that served it.
+Table&nbsp;8 shows one run of each design in configuration n5.</p>
+<div class="tbl"><div class="cap">Node × task matrix for A-n5-exp-r1 and B-n5-exp-r1: ingestion and indexing tasks done, and
+search requests served through the gateway (all concurrency levels).</div>
+<table><thead><tr><th>Worker (host)</th><th class="n">A ingest</th><th class="n">A index</th><th class="n">A searches</th><th class="n">B ingest</th><th class="n">B index</th><th class="n">B searches</th></tr></thead>
+<tbody>
+<tr><td>C (192.168.137.1)</td><td class="n">20</td><td class="n">33</td><td class="n">8519</td><td class="n">27</td><td class="n">34</td><td class="n">1161</td></tr>
+<tr><td>N1 (192.168.137.40)</td><td class="n">21</td><td class="n">11</td><td class="n">8520</td><td class="n">18</td><td class="n">16</td><td class="n">1160</td></tr>
+<tr><td>N2 (192.168.137.133)</td><td class="n">19</td><td class="n">11</td><td class="n">8521</td><td class="n">18</td><td class="n">15</td><td class="n">1161</td></tr>
+<tr><td>N3 (192.168.137.59)</td><td class="n">18</td><td class="n">34</td><td class="n">8519</td><td class="n">14</td><td class="n">16</td><td class="n">1161</td></tr>
+<tr><td>N4 (192.168.137.47)</td><td class="n">20</td><td class="n">9</td><td class="n">8522</td><td class="n">21</td><td class="n">17</td><td class="n">1161</td></tr>
+</tbody></table></div>
+<p>Searches are split evenly by the round robin of the gateway. Ingestion tasks are also spread evenly, because they are
+limited by the per-worker download rate. Indexing tasks concentrate on the fastest machines (C and N3 in A), because a
+worker claims a new task as soon as it has a free indexing thread. This is the self-balancing behaviour of the pull model.</p>
+
+<!-- ================================================================== 6 -->
+<h1>Fault-tolerance (chaos) tests</h1>
+<h2>Procedure</h2>
+<p><code>scripts/chaos.sh</code> runs from C in configuration n4. It empties the cluster and ingests books 1–60. Then it
+starts 8 closed-loop search clients through the gateway for 120 s and, at the same time, the ingestion of books 61–100.
+At second 30 it crashes the chosen worker(s) with <code>POST /admin/crash</code>, which halts the JVM without any
+goodbye, like <code>kill -9</code>. At second 75 a loop on the crashed machine restarts the worker. At the end it runs
+<code>verify</code> and saves the routing timeline of the gateway. N1 holds the control connection and is never crashed. The
+tests were: <b>crash1</b>, N4 crashed (both designs), and <b>crash2</b>, N3 and N4 crashed at the same time (Design A). Each
+test ran three times, restoring the cluster in between.</p>
+<p>In all nine runs the ingestion of books 61–100 had already finished 14–20 s <i>before</i> the crash. The tests therefore
+measure search availability, routing and data survival. Task takeover after a crash was not exercised in them, and no task
+needed a retry.</p>
+
+<h2>Availability</h2>
+<div class="tbl"><div class="cap">Chaos runs (8 clients, 120 s). Times are seconds after the crash; with two crashed nodes,
+the later of the two.</div>
+<table><thead><tr><th>Run</th><th class="n">q/s</th><th class="n">requests</th><th class="n">failed</th><th class="n">retried</th><th class="n">p95 ms</th><th class="n">max ms</th><th class="n">out of pool</th><th class="n">left registry</th><th class="n">READY again</th><th>verify</th></tr></thead>
+<tbody>
+<tr><td>A-n4-crash1-r1</td><td class="n">630</td><td class="n">75&nbsp;643</td><td class="n">0</td><td class="n">8</td><td class="n">29.7</td><td class="n">1387</td><td class="n">+1.6</td><td class="n">+11.2</td><td class="n">+48.5</td><td>OK</td></tr>
+<tr><td>A-n4-crash1-r2</td><td class="n">627</td><td class="n">75&nbsp;193</td><td class="n">0</td><td class="n">8</td><td class="n">29.2</td><td class="n">1369</td><td class="n">+1.6</td><td class="n">+8.8</td><td class="n">+48.6</td><td>OK</td></tr>
+<tr><td>A-n4-crash1-r3</td><td class="n">559</td><td class="n">67&nbsp;081</td><td class="n">0</td><td class="n">8</td><td class="n">37.4</td><td class="n">1385</td><td class="n">+1.6</td><td class="n">+10.8</td><td class="n">+48.7</td><td>OK</td></tr>
+<tr><td>A-n4-crash2-r1</td><td class="n">558</td><td class="n">66&nbsp;909</td><td class="n">3</td><td class="n">10</td><td class="n">38.6</td><td class="n">1469</td><td class="n">+2.8</td><td class="n">+11.9</td><td class="n">+58.9</td><td>OK</td></tr>
+<tr><td>A-n4-crash2-r2</td><td class="n">691</td><td class="n">82&nbsp;912</td><td class="n">0</td><td class="n">10</td><td class="n">30.1</td><td class="n">3030</td><td class="n">+1.7</td><td class="n">+11.7</td><td class="n">+60.7</td><td>OK</td></tr>
+<tr><td>A-n4-crash2-r3</td><td class="n">602</td><td class="n">72&nbsp;289</td><td class="n">3</td><td class="n">13</td><td class="n">34.8</td><td class="n">3017</td><td class="n">+2.8</td><td class="n">+12.8</td><td class="n">+56.2</td><td>OK</td></tr>
+<tr><td>B-n4-crash1-r1</td><td class="n">92</td><td class="n">11&nbsp;069</td><td class="n">0</td><td class="n">13</td><td class="n">157.8</td><td class="n">3886</td><td class="n">+1.6</td><td class="n">+9.8</td><td class="n">+51.0</td><td>OK</td></tr>
+<tr><td>B-n4-crash1-r2</td><td class="n">91</td><td class="n">10&nbsp;940</td><td class="n">0</td><td class="n">8</td><td class="n">168.1</td><td class="n">3130</td><td class="n">+1.7</td><td class="n">+11.6</td><td class="n">+48.9</td><td>OK</td></tr>
+<tr><td>B-n4-crash1-r3</td><td class="n">89</td><td class="n">10&nbsp;651</td><td class="n">0</td><td class="n">11</td><td class="n">180.2</td><td class="n">4080</td><td class="n">+1.6</td><td class="n">+8.6</td><td class="n">+49.0</td><td>OK</td></tr>
+</tbody></table></div>
+<figure><img src="figures/chaos_timeline.png" style="width:16cm">
+<figcaption>Successful searches per second around the crash (repetition r1 of each test). Grey band: ingestion and
+indexing of books 61–100. Dashed lines: events from the gateway's routing log and the chaos script.</figcaption></figure>
+<ul>
+  <li><b>One node down: no failed request in either design.</b> The first query sent to the dead node fails after the
+      connection timeout. The gateway removes the node from the pool at that moment (+1.6 s) and retries the query on
+      another instance. The 8–13 retried requests per run are those queries, and the clients never see an error. The
+      registry entry expires 9–13 s after the crash (TTL 10 s plus heartbeat phase).</li>
+  <li><b>Two nodes down (A): 3, 0 and 3 failed requests</b> out of 67&nbsp;000–83&nbsp;000 (availability ≥ 99.995%). All
+      failures happened in the second of the crash, when a query to one dead node was retried on the other dead node before
+      either had been removed. Once both were out of the pool, the two surviving laptops served everything from their local
+      copies.</li>
+  <li><b>Latency.</b> p95 stayed close to normal (A: 29–39 ms; B: 158–180 ms). The maximum latencies (1.4–4.1 s) are the
+      requests that waited for the connection timeout before their retry.</li>
+</ul>
+
+<h2>Recovery and integrity</h2>
+<ul>
+  <li><b>Rejoin.</b> The crashed worker was restarted at +45 s and was READY again 3.4 s later in A and 3.6–5.7 s later in B
+      (+48.5 to +51 s). In A the restarted worker reloads its index copy from local disk and only checks that it has the
+      current version. In B it rejoins the cluster and Hazelcast migrates partitions back to it. With two nodes restarting
+      at once (A), READY took 11–15 s after the restart.</li>
+  <li><b>Cost of rejoining.</b> Figure&nbsp;6 shows that the throughput of the whole cluster <b>drops while the node
+      rejoins</b> (between about +45 s and +60 s) in both designs. Hazelcast is migrating partitions of all shared maps to
+      the new member during that time. In B the drop is deeper because the index itself is migrating. After the crash, and
+      before the rejoin, throughput was higher than before, because indexing had ended and the three remaining workers had
+      spare capacity.</li>
+  <li><b>Integrity.</b> In all nine runs <code>verify</code> found all 98 books with correct checksums, all published,
+      every task finished, and identical results on every instance. <b>No data was lost</b>, including in the two-node crash of
+      Design A, where some partitions lost both owner and backup. The surviving copies of books and segments refilled
+      the cluster.</li>
+</ul>
+
+<h2>Other events observed</h2>
+<p>The routing logs also show short pool changes of nodes that were <i>not</i> crashed. None of them caused a failed
+request, because the gateway retries on another instance and readiness checks re-admit a node within seconds:</p>
+<ul>
+  <li>N1 briefly <b>left the registry</b> in four runs while Hazelcast was repartitioning: about 10 s after the two-node
+      crash, or about 53 s after a crash, when the restarted node rejoined. It was READY again 1.1–2.7 s later. Its
+      heartbeat write was delayed by the migration and its 10 s entry expired, although the instance kept answering.</li>
+  <li>During the rejoin after the two-node crash, N2 (the 2015 MacBook Air) was <b>removed after an HTTP timeout</b> and
+      re-added 0.2–0.6 s later. In one run N1 failed one readiness check and was READY again after 5 s.</li>
+  <li>In B, 15–22 s before the crash, while books 61–100 were being indexed, N1, N2 or N3 were removed after HTTP timeouts
+      and re-added 0.3–2.1 s later. Indexing in B writes the postings to all members, which slows the queries of every
+      node.</li>
+  <li>The clock of N3 was 186 s behind the control desktop, so its resource windows were shifted to match. The resource
+      monitor of N1 stopped for about 5 minutes after an out-of-memory event on that laptop, so A-n4-crash2-r3 and
+      A-n5-exp-r1 have partial or no resource data for N1.</li>
+</ul>
+
+<!-- ================================================================== 7 -->
+<h1>Discussion and recommendation</h1>
+<p><b>We recommend Design A (complete local index copies) for our search engine.</b> The reasons, all measured on the
+same machines with the same data:</p>
+<ol>
+  <li><b>Search is 5–8 times faster</b> (2.2–3.1 thousand q/s against 0.26–0.51 thousand at 32 clients), with 2–6 ms
+      single-client latency against 14–31 ms. A search engine is read-heavy, so this is the dominant metric.</li>
+  <li><b>It does not degrade when nodes are added.</b> In B every added member makes more term reads remote. On a slow or
+      shared network, more nodes made B <i>slower</i>.</li>
+  <li><b>It is more robust.</b> A survived a two-node crash with one backup without losing data and with 3 failed
+      requests at most. A restarted node is ready in about 3 s from its local copy. In B the same double failure could lose
+      index partitions, and every rejoin migrates part of the index.</li>
+  <li><b>Equal freshness and ingestion.</b> The price of A, downloading each new segment to every search node, did not show
+      in freshness (about 2.5 s in both designs, dominated by the 2 s batching) nor in ingestion time.</li>
+</ol>
+<p><b>When would B be the right choice?</b> When the index is much larger than the memory or disk of one node, because
+B splits it while A replicates it in full. Also when the nodes are connected by a fast, low-latency network, where a remote
+read costs microseconds instead of milliseconds over Wi-Fi, and when new search nodes must start without downloading the
+whole index. For our corpus, the full index takes less memory than the JVM and Hazelcast themselves, so none of these
+applies.</p>
+
+<!-- ================================================================== 8 -->
+<h1>Limitations</h1>
+<ul>
+  <li><b>Network.</b> All laptops used Wi-Fi through a hotspot on C. This penalises B more than A, which is part of the
+      result, and it explains the variance between repetitions (A-n4-exp-r2). A wired network would give higher absolute
+      numbers.</li>
+  <li><b>Single load generator and gateway on C.</b> C also hosted the hotspot and, in n3 and n5, a worker. Throughput
+      still grew with concurrency, so the load generator was not saturated, but C's worker gets the queries that do not cross
+      the network, which favours the configurations that include C.</li>
+  <li><b>Heterogeneous hardware.</b> The 2015 MacBook Air (N2) is much slower than the other machines. Round-robin routing
+      gives it the same share of queries, so it limits the latency tails.</li>
+  <li><b>Short measurement windows</b> (10 s per concurrency level, 30 s in A-n4) and three repetitions. Repetitions are
+      consistent except where noted.</li>
+  <li><b>Chaos coverage.</b> Ingestion had finished before the crash, so task takeover after a crash was not exercised in
+      these runs. The two-node crash was run only in Design A. A network partition (split brain) was not tested; Hazelcast
+      has no quorum configured.</li>
+  <li><b>Small corpus.</b> 98 books are enough to compare the designs under the same conditions, but too few to show the
+      memory cost of the full copies of Design A.</li>
+</ul>
+
+<!-- ================================================================== 9 -->
+<h1>Conclusions</h1>
+<p>Stage 3 turned the search engine into a cluster of interchangeable workers on five physical machines and three
+operating systems. The workers coordinate through Hazelcast with leased tasks and atomic publication, and they are reached
+through a gateway with automatic discovery and readiness-based routing. Two designs were deployed with the same code and
+compared in 24 benchmark runs and 9 chaos runs. All of them passed the integrity verification.</p>
+<p>Keeping a complete local copy of the index on every search node (Design A) was faster, scaled better and recovered
+faster than the distributed in-memory index (Design B), with the same freshness and ingestion speed. Both designs kept the
+search service available when a node crashed, without a single failed request, thanks to the immediate removal and retry
+in the gateway. Design A also survived two simultaneous crashes without losing data.
+On a network like ours, moving the index to the queries (A) beats moving the queries to the index (B).</p>
+<p>As future work we would add a second gateway, a quorum to handle network partitions, a chaos test that crashes a node
+during ingestion to measure task takeover, and a wired network with a larger corpus. The larger corpus would show where the
+memory cost of Design A starts to matter.</p>
+
+<!-- ================================================================== A -->
+<h1 class="nonum">Appendix A&ensp;Reproducing the experiments</h1>
+<pre>mvn clean package -DskipTests                       # worker.jar, gateway.jar, tools.jar
+# on every machine (deploy/cluster.env lists the members and the gateway):
+python3 scripts/monitor.py --run-id session --out logs
+bash scripts/node.sh start-worker a                  # or b
+# on the control machine:
+bash scripts/node.sh start-gateway a
+bash scripts/experiment.sh a A-n2-exp-r1 1-100 1,4,16,32
+CRASH_NODES=192.168.137.47 bash scripts/chaos.sh a A-n4-crash1-r1
+python scripts/aggregate_results.py                 # tables in results/summary, figures in report/figures</pre>
+<p>Repository layout: <code>common/</code>, <code>worker/</code>, <code>gateway/</code>, <code>tools/</code> (code);
+<code>deploy/</code> (one environment file per design and the cluster member list); <code>scripts/</code> (deployment,
+experiments, chaos, monitor, live views); <code>results/</code> (one folder per run with raw CSV/JSON, console logs, resource
+summaries per machine and the aggregated tables); <code>logs/</code> (raw logs of the control machine); <code>docs/</code>
+(architecture and experiment protocol).</p>
+
+</body>
+</html>
