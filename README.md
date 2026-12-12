@@ -3,7 +3,7 @@
 Group **UAV-2** (ULPGC, Big Data 2026/2027): Hugo Amador Hidalgo, Jesús Varela Vasquez, Amai Suárez Navarro.
 
 - Repository: https://github.com/UAV-2/Stage_3
-- Video: **[Stage 3] Search Engine Project – UAV-2 (ULPGC)**, VIDEO_LINK
+- Video: **[Stage 3] Search Engine Project – UAV-2 (ULPGC)**, https://youtu.be/m-rAsFiBJo8
 - Report: [report/report.pdf](report/report.pdf)
 
 The Project Gutenberg search engine of Stages 1 and 2, now distributed over several physical computers. Two designs
