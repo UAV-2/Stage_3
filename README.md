@@ -2,7 +2,7 @@
 
 Group **UAV-2** (ULPGC, Big Data 2026/2027): Hugo Amador Hidalgo, Jesús Varela Vasquez, Amai Suárez Navarro.
 
-- Repository: https://github.com/UAV-2/stage_3
+- Repository: https://github.com/UAV-2/Stage_3
 - Video: **[Stage 3] Search Engine Project – UAV-2 (ULPGC)**, VIDEO_LINK
 - Report: [report/report.pdf](report/report.pdf)
 
